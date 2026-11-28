@@ -50,6 +50,7 @@ public class Prueba : MonoBehaviour
         manager = new Ronda_Manager(cargador, estadisticas, trivia, tienda);
         manager.generadorMonedas = generadorMonedas;
         manager.banco = banco;
+        Enemigo_Mitosis.Registrador = manager.Registrar_Enemigo_Extra;
 
         // Menú
         GameObject prefabMenu = Resources.Load<GameObject>("Vista_Esqueleto/Menu_Principal");

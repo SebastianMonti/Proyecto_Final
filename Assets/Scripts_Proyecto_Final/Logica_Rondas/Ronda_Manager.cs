@@ -168,4 +168,9 @@ public class Ronda_Manager
         Iniciar_Ronda();                              
     }
 
+    public void Registrar_Enemigo_Extra(Enemigo e)
+    {
+        ronda?.Agregar_Horda(new List<Enemigo> { e });
+    }
+
 }
