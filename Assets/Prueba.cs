@@ -1,3 +1,4 @@
+using Palmmedia.ReportGenerator.Core.Parser.Analysis;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -14,6 +15,7 @@ public class Prueba : MonoBehaviour
     private Presentador_Impuestos presentadorImpuestos;
     private Presentador_Fin_Juego presentadorFinJuego;
     private Presentador_Jugando presentadorJugando;
+    private Banco_Preguntas_Hibrido banco;
 
     void Start()
     {
@@ -38,11 +40,16 @@ public class Prueba : MonoBehaviour
 
         Fabrica_Enemigos fabrica = new Fabrica_Enemigos(tablero, generadorMonedas, controlador_Entidades, personaje);
         Cargador_Rondas cargador = new Cargador_Rondas(fabrica, tablero);
-        Controlador_Trivia trivia = new Controlador_Trivia(new Banco_Preguntas_Local());
+
+
+        banco  = new Banco_Preguntas_Hibrido("https://trivia-proxy.sofiaabejdid853.workers.dev", new Banco_Preguntas_Local());
+        Controlador_Trivia trivia = new Controlador_Trivia(banco);
+        //Controlador_Trivia trivia = new Controlador_Trivia(new Banco_Preguntas_Local());
 
         Tienda tienda = new Tienda(estadisticas);                       // UNA sola tienda
         manager = new Ronda_Manager(cargador, estadisticas, trivia, tienda);
         manager.generadorMonedas = generadorMonedas;
+        manager.banco = banco;
 
         // Menú
         GameObject prefabMenu = Resources.Load<GameObject>("Vista_Esqueleto/Menu_Principal");
@@ -112,6 +119,7 @@ public class Prueba : MonoBehaviour
     }
     void Update()
     {
+        banco.Actualizar();
         manager.Actualizar(Time.deltaTime);
 
         bool enBatalla = manager.Fase == Fase.Batalla;
@@ -121,7 +129,7 @@ public class Prueba : MonoBehaviour
         {
             controladorExplosiones.Actualizar(Time.deltaTime);
         }
-
+        
         presentadorJugando?.Actualizar();
         presentadorTrivia?.Actualizar();
         presentadorTienda?.Actualizar();

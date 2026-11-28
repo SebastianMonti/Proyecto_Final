@@ -16,6 +16,7 @@ public class Ronda_Manager
     public int Numero => numero;
     public Ronda Ronda_Actual => ronda;
     public Generador_Monedas generadorMonedas;
+    public Banco_Preguntas_Hibrido banco;
 
     Ronda ronda;
     int numero = 1;
@@ -43,10 +44,10 @@ public class Ronda_Manager
         DatosRonda datos = cargador.ObtenerDatosRonda(numero);
         saldoInicialRonda = stats.Obtener_Monedas();
         ronda = new Ronda(datos, DURACION_BASE + stats.tiempo_extra);
-
+       
         Fase = Fase.Batalla;
         Debug.Log($"Ronda {numero}: horda de {datos.CantidadHorda}, impuesto {datos.Impuesto}");
-    
+        banco?.Precargar(numero);
         Guardar_Progreso();
     }
 

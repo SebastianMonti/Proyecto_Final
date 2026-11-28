@@ -45,6 +45,14 @@ public class Controlador_Trivia
         Estado = Estado_Trivia.Cargando;
         proveedor.Obtener(dificultad, pregunta =>
         {
+            if (pregunta == null)
+            {
+                // no hay pregunta de ningún origen: se trata como no participar
+                Participo = false;
+                GananciasFinales = Ganancias;
+                Estado = Estado_Trivia.Resultado;
+                return;
+            }
             Pregunta_Actual = pregunta;
             Estado = Estado_Trivia.Respondiendo;
         });
