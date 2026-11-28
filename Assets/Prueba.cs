@@ -17,6 +17,8 @@ public class Prueba : MonoBehaviour
     private Presentador_Jugando presentadorJugando;
     private Banco_Preguntas_Hibrido banco;
 
+    private Vista_Tablero vistaTablero;
+
     void Start()
     {
         if (Servicio_Localizacion.Instancia == null)
@@ -27,6 +29,11 @@ public class Prueba : MonoBehaviour
         }
 
         Tablero tablero = new Tablero();
+
+        GameObject tableroObj = new GameObject("Tablero_Visual");
+        vistaTablero = tableroObj.AddComponent<Vista_Tablero>();
+        vistaTablero.Dibujar(tablero);
+
         Estadisticas estadisticas = new Estadisticas();
         Controlador_Entidades controlador_Entidades = new Controlador_Entidades(estadisticas);
         Generador_Monedas generadorMonedas = new Generador_Monedas(tablero, new System.Random(), estadisticas);
@@ -144,6 +151,11 @@ public class Prueba : MonoBehaviour
         presentadorTienda?.Dispose();
         presentadorImpuestos?.Dispose();
         presentadorFinJuego?.Dispose();
+
+        if (vistaTablero != null)
+        {
+            vistaTablero.LimpiarTablero();
+        }
     }
 }
 
