@@ -52,11 +52,10 @@ public class Banco_Preguntas_Hibrido : IProveedor_Preguntas
         {
             string idioma = Servicio_Localizacion.Instancia != null &&
                             Servicio_Localizacion.Instancia.IdiomaActual == Idioma_Juego.Ingles ? "en" : "es";
-
+            Debug.Log($"[IA] Idioma enviado: {idioma} | Ronda: {ronda}");
             string prompt = idioma == "en"
-                ? $"Create 1 multiple-choice trivia question with 4 options, difficulty {ronda} of 50 (1=easiest, 50=hardest). Return ONLY JSON with keys: \"texto\" (string), \"opciones\" (array of 4 strings), \"correcta\" (integer 0 to 3)."
-                : $"Crea 1 pregunta de trivia de opción múltiple con 4 opciones, dificultad {ronda} de 50 (1=más fácil, 50=más difícil). Devuelve SOLO JSON con las claves: \"texto\" (string), \"opciones\" (array de 4 strings), \"correcta\" (entero de 0 a 3).";
-
+            ? $"IMPORTANT: Write the question and all 4 options strictly in English. Create 1 multiple-choice trivia question with 4 options, difficulty {ronda} of 50 (1=easiest, 50=hardest). Return ONLY valid JSON with keys: \"texto\" (string in English), \"opciones\" (array of 4 strings in English), \"correcta\" (integer 0 to 3)."
+            : $"IMPORTANTE: Escribe la pregunta y las 4 opciones estrictamente en español. Crea 1 pregunta de trivia de opción múltiple con 4 opciones, dificultad {ronda} de 50 (1=más fácil, 50=más difícil). Devuelve SOLO JSON válido con las claves: \"texto\" (string en español), \"opciones\" (array de 4 strings en español), \"correcta\" (entero de 0 a 3).";
             var payload = new Gemini_Request
             {
                 contents = new[]
