@@ -13,7 +13,7 @@ public abstract class Enemigo : Entidad
     protected Controlador_Entidades controlador_entidades;
     protected Ronda ronda_manager;
 
-    // Estático para que varios enemigos moviéndose en el mismo frame no elijan la misma dirección
+    // Estï¿½tico para que varios enemigos moviï¿½ndose en el mismo frame no elijan la misma direcciï¿½n
     protected static Random rnd = new Random();
 
     public virtual Celda Mover()
@@ -24,7 +24,7 @@ public abstract class Enemigo : Entidad
         {
             Celda c = vecinas[rnd.Next(vecinas.Count)];
 
-            if (!c.Hay_Enemigo())
+            if (!c.Hay_Enemigo() && !c.Hay_Pozo())
             {
                 celda_actual.Quitar_Entidad(this);
                 c.Establecer_Entidad(this);
@@ -36,9 +36,9 @@ public abstract class Enemigo : Entidad
         return celda_actual;
     }
 
-    public virtual void Decrementar_Vida(int Daño_Recibido)
+    public virtual void Decrementar_Vida(int Danio_Recibido)
     {
-        Puntos_de_Vida -= Daño_Recibido;
+        Puntos_de_Vida -= Danio_Recibido;
         if (Puntos_de_Vida <= 0)
         {
             Puntos_de_Vida = 0;
@@ -60,7 +60,7 @@ public abstract class Enemigo : Entidad
 
     public virtual void Reaccionar_A_Moneda(Moneda m)
     {
-        // Vacío por defecto; Enemigo_Avaro lo sobreescribe
+        // Vacï¿½o por defecto; Enemigo_Avaro lo sobreescribe
     }
     public bool Esta_Vivo => Puntos_de_Vida > 0;
 

@@ -13,7 +13,7 @@ public class Enemigo_Avaro : Enemigo
         Generador_Monedas generadorMonedas,
         Controlador_Entidades controladorEntidades)
     {
-        Puntos_de_Vida = 35; // Más resistente al aparecer recién en ronda 11
+        Puntos_de_Vida = 35; // Mï¿½s resistente al aparecer reciï¿½n en ronda 11
         celda_actual = celdaInicial;
         celda_actual.Establecer_Entidad(this);
 
@@ -36,7 +36,7 @@ public class Enemigo_Avaro : Enemigo
     {
         Celda celdaMoneda = tablero.Obtener_Celda_Moneda_Mas_Cercana(celda_actual);
 
-        // Si no hay monedas disponibles en el mapa, se mueve aleatorio como el básico
+        // Si no hay monedas disponibles en el mapa, se mueve aleatorio como el bï¿½sico
         if (celdaMoneda == null)
         {
             return base.Mover();
@@ -54,8 +54,8 @@ public class Enemigo_Avaro : Enemigo
 
             foreach (Celda candidata in vecinas)
             {
-                if (candidata.Hay_Enemigo())
                 {
+                if (candidata.Hay_Enemigo() || candidata.Hay_Pozo())
                     continue;
                 }
 
@@ -94,13 +94,13 @@ public class Enemigo_Avaro : Enemigo
         if (m == null) return;
 
         m.Atrapada();
-        Debug.Log("Enemigo_Avaro eliminó una moneda del tablero.");
+        Debug.Log("Enemigo_Avaro elimino una moneda del tablero.");
     }
 
-    public override void Decrementar_Vida(int Daño_Recibido)
+    public override void Decrementar_Vida(int Danio_Recibido)
     {
-        base.Decrementar_Vida(Daño_Recibido);
-        Debug.Log($"Enemigo_Avaro recibió {Daño_Recibido} de daño. Vida actual: {Puntos_de_Vida}");
+        base.Decrementar_Vida(Danio_Recibido);
+        Debug.Log($"Enemigo_Avaro recibiï¿½ {Danio_Recibido} de daï¿½o. Vida actual: {Puntos_de_Vida}");
 
         if (Puntos_de_Vida <= 0)
         {

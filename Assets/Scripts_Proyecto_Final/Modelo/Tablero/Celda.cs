@@ -29,6 +29,11 @@ using System.Collections.Generic;
             return Entidades.Exists(entidad => entidad is Enemigo);
         }
 
+        public bool Hay_Pozo()
+        {
+            return Entidades.Exists(entidad => entidad is Pozo) ;
+        }
+
         public void Establecer_Entidad(Entidad entidad)
         {
             if (entidad != null && !Entidades.Contains(entidad))

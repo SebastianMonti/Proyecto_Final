@@ -54,7 +54,7 @@ public class Enemigo_Alfil : Enemigo
         {
             Celda c = vecinas[rnd.Next(vecinas.Count)];
 
-            if (!c.Hay_Enemigo())
+            if (!c.Hay_Enemigo() && !c.Hay_Pozo())
             {
                 celda_actual.Quitar_Entidad(this);
                 c.Establecer_Entidad(this);

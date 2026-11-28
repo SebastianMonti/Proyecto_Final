@@ -27,14 +27,12 @@
     }
     public void Actualizar_Posicion(Celda Celda_A_La_Que_Se_Mueve)
     {
-        // 1. Le avisa al tablero que la celda en la que estaba ya no va a estar más[cite: 27]
-        Celda_Actual.Quitar_Entidad(this);
-
-        // 2. El personaje actualiza la celda en la que está[cite: 27]
-        Celda_Actual = Celda_A_La_Que_Se_Mueve;
-
-        // 3. Establece su propia referencia en la nueva celda[cite: 27]
-        Celda_Actual.Establecer_Entidad(this);
+        if (!Celda_A_La_Que_Se_Mueve.Hay_Pozo())
+        {
+            Celda_Actual.Quitar_Entidad(this);
+            Celda_Actual = Celda_A_La_Que_Se_Mueve;
+            Celda_Actual.Establecer_Entidad(this);
+        }
     }
 
     public Celda Obtener_Celda_Actual()

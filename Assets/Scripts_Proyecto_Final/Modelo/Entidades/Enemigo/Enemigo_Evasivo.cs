@@ -14,7 +14,7 @@ public class Enemigo_Evasivo : Enemigo
         Controlador_Entidades controladorEntidades,
         Personaje jugador)
     {
-        Puntos_de_Vida = 40; // Más vida que el básico (20)
+        Puntos_de_Vida = 40; // Mï¿½s vida que el bï¿½sico (20)
         celda_actual = celdaInicial;
         celda_actual.Establecer_Entidad(this);
 
@@ -26,7 +26,7 @@ public class Enemigo_Evasivo : Enemigo
         presentador = new Presentador_Enemigo_Evasivo(this);
         presentador.dibujar(celda_actual.Obtener_Posicion_X(), celda_actual.Obtener_Posicion_Z());
 
-        // Recompensa un poco mayor al tener más vida (o podés cambiarlo a Moneda_Plata si ya la tenés)
+        // Recompensa un poco mayor al tener mï¿½s vida (o podï¿½s cambiarlo a Moneda_Plata si ya la tenï¿½s)
         Lista_Monedas = new List<Moneda>();
         for (int i = 0; i < 5; i++)
         {
@@ -55,7 +55,7 @@ public class Enemigo_Evasivo : Enemigo
             foreach (Celda candidata in vecinas)
             {
                 // Evita pisar otro enemigo o meterse encima del jugador
-                if (candidata.Hay_Enemigo() || candidata == celdaJugador)
+                if (candidata.Hay_Enemigo() || candidata == celdaJugador || candidata.Hay_Pozo())
                 {
                     continue;
                 }
@@ -91,10 +91,10 @@ public class Enemigo_Evasivo : Enemigo
         return celda_actual;
     }
 
-    public override void Decrementar_Vida(int Daño_Recibido)
+    public override void Decrementar_Vida(int Danio_Recibido)
     {
-        base.Decrementar_Vida(Daño_Recibido);
-        Debug.Log($"Enemigo_Evasivo recibió {Daño_Recibido} de daño. Vida actual: {Puntos_de_Vida}");
+        base.Decrementar_Vida(Danio_Recibido);
+        Debug.Log($"Enemigo_Evasivo recibiï¿½ {Danio_Recibido} de daï¿½o. Vida actual: {Puntos_de_Vida}");
 
         if (Puntos_de_Vida <= 0)
         {
