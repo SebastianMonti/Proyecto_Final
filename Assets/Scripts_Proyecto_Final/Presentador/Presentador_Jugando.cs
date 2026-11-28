@@ -1,7 +1,8 @@
 using System;
+
 using UnityEngine;
 
-public class Presentador_Jugando 
+public class Presentador_Jugando
 {
     private readonly Ronda_Manager manager;
     private readonly Estadisticas estadisticas;
@@ -18,7 +19,17 @@ public class Presentador_Jugando
         this.estadisticas = estadisticas ?? throw new ArgumentNullException(nameof(estadisticas));
         this.vista = vista != null ? vista : throw new ArgumentNullException(nameof(vista));
 
+        if (Servicio_Localizacion.Instancia != null)
+        {
+            Servicio_Localizacion.Instancia.OnIdiomaCambiado += ManejarIdiomaCambiado;
+        }
+
         vista.Mostrar(false);
+    }
+
+    private void ManejarIdiomaCambiado()
+    {
+        ReiniciarCache();
     }
 
     public void Actualizar()
@@ -74,6 +85,11 @@ public class Presentador_Jugando
 
     public void Dispose()
     {
+        if (Servicio_Localizacion.Instancia != null)
+        {
+            Servicio_Localizacion.Instancia.OnIdiomaCambiado -= ManejarIdiomaCambiado;
+        }
+
         if (vista != null)
         {
             vista.Mostrar(false);

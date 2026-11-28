@@ -1,5 +1,7 @@
 {
   "entradas": [
+    { "clave": "hud_ronda", "texto": "ROUND:{0}" },
+    { "clave": "hud_tiempo", "texto": "T:{0}" },
     {"clave": "idioma.es", "texto": "Español"},
     {"clave": "idioma.en", "texto": "English"},
     {"clave": "menu.nueva_partida", "texto": "New game"},

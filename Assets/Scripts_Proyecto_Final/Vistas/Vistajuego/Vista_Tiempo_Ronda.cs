@@ -2,7 +2,6 @@ using TMPro;
 using UnityEngine;
 
 public class Vista_Tiempo_Ronda : MonoBehaviour
-
 {
     [SerializeField] private GameObject panelHud;
     [SerializeField] private TMP_Text textoPlata;
@@ -33,7 +32,10 @@ public class Vista_Tiempo_Ronda : MonoBehaviour
     {
         if (textoRonda != null)
         {
-            textoRonda.text = $"RONDA:{numeroRonda}";
+            string etiqueta = Servicio_Localizacion.Instancia != null
+                ? Servicio_Localizacion.Instancia.Obtener("hud_ronda", numeroRonda)
+                : $"RONDA:{numeroRonda}";
+            textoRonda.text = etiqueta;
         }
     }
 
@@ -41,7 +43,11 @@ public class Vista_Tiempo_Ronda : MonoBehaviour
     {
         if (textoTiempo != null)
         {
-            textoTiempo.text = $"T:{Mathf.Max(0, segundosRestantes)}";
+            int seg = Mathf.Max(0, segundosRestantes);
+            string etiqueta = Servicio_Localizacion.Instancia != null
+                ? Servicio_Localizacion.Instancia.Obtener("hud_tiempo", seg)
+                : $"T:{seg}";
+            textoTiempo.text = etiqueta;
         }
     }
 }
