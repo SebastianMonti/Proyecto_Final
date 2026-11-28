@@ -236,4 +236,22 @@ using System.Collections.Generic;
 
             return vecinas;
         }
+
+                public List<Celda> Obtener_Todas_Las_Celdas()
+        {
+            List<Celda> todas = new List<Celda>(ancho_x * ancho_z);
+
+            for (int i = 0; i < ancho_x; i++)
+            {
+                for (int j = 0; j < ancho_z; j++)
+                {
+                    if (tablero[i, j] != null)
+                    {
+                        todas.Add(tablero[i, j]);
+                    }
+                }
+            }
+
+            return todas;
+        }
     }
