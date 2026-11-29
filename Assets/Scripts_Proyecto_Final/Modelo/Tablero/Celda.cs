@@ -44,13 +44,6 @@ using System.Collections.Generic;
         {
             return new List<Entidad>(Entidades);
         }                  
-        public void Remover_Entidad()
-        {
-            if (Entidades.Count > 0)
-            {
-                Entidades.RemoveAt(Entidades.Count - 1);
-            }
-        }
 
         public bool Quitar_Entidad(Entidad entidad)
         {
