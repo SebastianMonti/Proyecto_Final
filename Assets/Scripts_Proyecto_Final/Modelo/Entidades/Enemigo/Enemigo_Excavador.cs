@@ -28,6 +28,8 @@ public class Enemigo_Excavador : Enemigo
         for (int i = 0; i < 3; i++)
         {
             Lista_Monedas.Add(new Moneda_Cobre());
+            Lista_Monedas.Add(new Moneda_Plata());
+            Lista_Monedas.Add(new Moneda_Oro());
         }
     }
 
