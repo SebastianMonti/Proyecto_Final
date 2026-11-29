@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Enemigo_Mitosis : Enemigo
 {
+
     public static Action<Enemigo> Registrador;
 
     const int GENERACION_MAXIMA = 2;
@@ -54,7 +55,8 @@ public class Enemigo_Mitosis : Enemigo
 
     public override void Decrementar_Vida(int Danio_Recibido)
     {
-       
+ 
+
         bool esLimpieza = Danio_Recibido == int.MaxValue;
         bool morira = Puntos_de_Vida - Danio_Recibido <= 0;
 
@@ -65,7 +67,7 @@ public class Enemigo_Mitosis : Enemigo
         }
 
         base.Decrementar_Vida(Danio_Recibido);
-        Debug.Log($"Enemigo_Mitosis (gen {generacion}) recibió {Danio_Recibido} de daño. Vida actual: {Puntos_de_Vida}");
+        Debug.Log($"Enemigo_Mitosis (gen {generacion}) recibiï¿½ {Danio_Recibido} de daï¿½o. Vida actual: {Puntos_de_Vida}");
 
         if (Puntos_de_Vida <= 0)
         {
