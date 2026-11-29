@@ -31,6 +31,7 @@ public class Vista_Trivia : MonoBehaviour
     [SerializeField] private TMP_Text labelParticipar;
     [SerializeField] private TMP_Text labelNoParticipar;
     [SerializeField] private TMP_Text labelContinuar;
+    [SerializeField] private TMP_Text labelResultado;
 
     private Presentador_Trivia _presentador;
     private Estado_Visual_Trivia _estadoActual = Estado_Visual_Trivia.Decision;
@@ -224,17 +225,17 @@ public class Vista_Trivia : MonoBehaviour
                 if (_esResultadoSinRiesgo)
                 {
                     if (labelTitulo != null) labelTitulo.text = loc.Obtener("trivia.sin_riesgo");
-                    if (labelDetalle != null) labelDetalle.text = loc.Obtener("trivia.sin_riesgo_detalle", _gananciaRonda);
+                    if (labelResultado != null) labelResultado.text = loc.Obtener("trivia.sin_riesgo_detalle", _gananciaRonda);
                 }
                 else if (_esResultadoCorrecto)
                 {
                     if (labelTitulo != null) labelTitulo.text = loc.Obtener("trivia.correcto");
-                    if (labelDetalle != null) labelDetalle.text = loc.Obtener("trivia.correcto_detalle", _gananciaAnterior, _gananciaNueva);
+                    if (labelResultado != null) labelResultado.text = loc.Obtener("trivia.correcto_detalle", _gananciaAnterior, _gananciaNueva);
                 }
                 else
                 {
                     if (labelTitulo != null) labelTitulo.text = loc.Obtener("trivia.incorrecto");
-                    if (labelDetalle != null) labelDetalle.text = loc.Obtener("trivia.incorrecto_detalle", _respuestaCorrecta, _gananciaAnterior, _gananciaNueva);
+                    if (labelResultado != null) labelResultado.text = loc.Obtener("trivia.incorrecto_detalle", _respuestaCorrecta, _gananciaAnterior, _gananciaNueva);
                 }
                 break;
         }
