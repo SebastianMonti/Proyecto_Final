@@ -18,13 +18,8 @@
 
     public override void Dibujar(int Pos_X, int Pos_Z)
     {
-    //se usa el mover y el Actualizar_posicion para que el personaje se dibuje en la nueva posición
     }
 
-    public void Borrar(Presentador_Entidades p_personaje, int Pos_X, int Pos_Z)
-    {
-        // Lógica para decirle al presentador que elimine el gráfico anterior[cite: 27]
-    }
     public void Actualizar_Posicion(Celda Celda_A_La_Que_Se_Mueve)
     {
         if (!Celda_A_La_Que_Se_Mueve.Hay_Pozo())

@@ -65,8 +65,6 @@ public class Ronda_Manager
             Debug.Log($"[Ronda {numero}] Tiempo: {segundos}s | Vivos: {ronda.EnemigosVivos}");
         }
 
-        
-        
             if (ronda.Terminada)
             {
                 ronda.Limpiar_Enemigos();
@@ -82,18 +80,6 @@ public class Ronda_Manager
         {
             ronda.Agregar_Horda(cargador.ObtenerDatosRonda(numero).horda);
             Debug.Log("Horda nueva");
-        }
-    }
-
-    // El enemigo avisa cuando muere
-    public void Enemigo_Murio(Enemigo e)
-    {
-        ronda.Quitar(e);
-        if (ronda.SinEnemigos && !ronda.Terminada)
-        {
-            var nueva = cargador.ObtenerDatosRonda(numero).horda;
-
-            ronda.Agregar_Horda(nueva);
         }
     }
 

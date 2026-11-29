@@ -6,7 +6,6 @@ using System.Collections.Generic;
         private int x;
         private int z;
 
-        // Constructor para inicializar la posici�n y la lista
         public Celda(int x, int z)
         {
             this.x = x;

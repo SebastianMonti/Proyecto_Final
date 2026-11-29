@@ -11,7 +11,7 @@ public class Enemigo_Fantasma : Enemigo
         Generador_Monedas generadorMonedas,
         Controlador_Entidades controladorEntidades)
     {
-        Puntos_de_Vida = 45; // Aparece a partir de ronda 20
+        Puntos_de_Vida = 45; 
         celda_actual = celdaInicial;
         celda_actual.Establecer_Entidad(this);
 

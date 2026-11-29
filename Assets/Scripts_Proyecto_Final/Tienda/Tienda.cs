@@ -23,19 +23,17 @@ public class Tienda
         return saldo >= mejoras[indice].Precio;
     }
 
-    // Devuelve lo que costó (0 si no alcanzó el saldo). Quien la llama descuenta el saldo.
     public int Comprar(int indice, int saldo)
     {
         if (!Puede_Comprar(indice, saldo)) 
             return 0;
 
         Mejora m = mejoras[indice];
-        int costo = m.Precio;      // el precio ANTES de subir de nivel
+        int costo = m.Precio;      
         m.Subir_Nivel(stats);
         return costo;
     }
 
-    // Información de impuestos para la pantalla. 'ronda' = la que se acaba de jugar.
     public static int Ronda_Del_Proximo_Impuesto(int ronda)
     {
         return ((ronda + 4) / 5) * 5;
@@ -48,7 +46,7 @@ public class Tienda
     {
         return Cargador_Rondas.CalcularImpuesto(Ronda_Del_Proximo_Impuesto(ronda) / 5);
     }
-    // Persistencia: solo hay que guardar los niveles
+
     public int[] Obtener_Niveles()
     {
         var niveles = new int[mejoras.Count];

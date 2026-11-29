@@ -10,8 +10,8 @@ public class Pregunta
 {
     public string texto;
     public string[] opciones;
-    public int correcta;      // índice dentro de opciones
-    public int dificultad;    // 1 a 50
+    public int correcta;      
+    public int dificultad;    
 }
 
 [Serializable]

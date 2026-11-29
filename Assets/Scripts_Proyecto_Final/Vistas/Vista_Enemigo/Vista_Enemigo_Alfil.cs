@@ -17,26 +17,16 @@ public class Vista_Enemigo_Alfil : Vista_Enemigo
     {
         transform.position = new Vector3(posX, 0f, posZ);
 
-        //if (modeloVisual == null)
-        //{
-             GameObject prefab = Resources.Load<GameObject>("Enemigo_Alfil");
-            // GameObject prefab = Instantiate(Resources.Load("Enemigo_Basico")) as GameObject;
+        GameObject prefab = Resources.Load<GameObject>("Enemigo_Alfil");
+            
 
         if (prefab != null)
         {
             modeloVisual = Instantiate(prefab, transform);
         }
-        /*else
-        {
-            // Respaldo por si el prefab en Assets/Resources tiene otro nombre
-            Debug.LogWarning("No se encontró 'Enemigo_Basico' en Resources. Usando cubo de respaldo.");
-            modeloVisual = GameObject.CreatePrimitive(PrimitiveType.Cube);
-            modeloVisual.transform.SetParent(transform);
-            modeloVisual.GetComponent<Renderer>().material.color = Color.red;
-        }
-        */
+       
             modeloVisual.transform.localPosition = Vector3.zero;
-        //}
+        
     }
 
     public override void Mover(int posX, int posZ)

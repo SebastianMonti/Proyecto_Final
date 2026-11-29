@@ -8,20 +8,17 @@ using System.Collections.Generic;
         private int ancho_x;
         private int ancho_z;
 
-        //public Tablero(int ancho_x, int ancho_z)
         public Tablero()
         {
             this.ancho_x = 20;
             this.ancho_z = 20;
 
-            // Inicializaci�n de la matriz
             tablero = new Celda[ancho_x, ancho_z];
 
             for (int i = 0; i < ancho_x; i++)
             {
                 for (int j = 0; j < ancho_z; j++)
                 {
-                    // Le pasamos i, j para que la celda sepa su posici�n
                     tablero[i, j] = new Celda(i, j);
                 }
             }
@@ -29,12 +26,11 @@ using System.Collections.Generic;
 
         public Celda Obtener_Celda(int x, int z)
         {
-            // Verificamos que las coordenadas est�n dentro de los l�mites de la matriz
             if (x >= 0 && x < ancho_x && z >= 0 && z < ancho_z)
             {
                 return tablero[x, z];
             }
-            return null; // Si est� fuera de los l�mites
+            return null; 
         }
 
         public List<Celda> Obtener_Celdas_Libres()
@@ -58,7 +54,7 @@ using System.Collections.Generic;
         {
             if (origen == null) return null;
 
-            // 1. Primero revisamos la misma celda donde muri� el enemigo
+            
             if (origen.Esta_Libre())
             {
                 return origen;
@@ -68,14 +64,12 @@ using System.Collections.Generic;
             int oz = origen.Obtener_Posicion_Z();
             int maxRadio = System.Math.Max(ancho_x, ancho_z);
 
-            // 2. Buscamos en anillos alrededor del origen (distancia 1, 2, 3...)
             for (int radio = 1; radio < maxRadio; radio++)
             {
                 for (int dx = -radio; dx <= radio; dx++)
                 {
                     for (int dz = -radio; dz <= radio; dz++)
                     {
-                        // Evaluamos solo el per�metro del anillo actual
                         if (System.Math.Abs(dx) != radio && System.Math.Abs(dz) != radio)
                         {
                             continue;
@@ -96,7 +90,7 @@ using System.Collections.Generic;
                 }
             }
 
-            return null; // El tablero est� completamente lleno
+            return null; 
         }
     public Celda Obtener_Celda_Moneda_Mas_Cercana(Celda origen)
     {
@@ -165,11 +159,8 @@ using System.Collections.Generic;
             int cx = centro.Obtener_Posicion_X();
             int cz = centro.Obtener_Posicion_Z();
 
-            // 1. Agregamos la celda central (donde est� parado el personaje)
             celdasAfectadas.Add(centro);
 
-            // 2. Extendemos los 4 brazos seg�n el valor de 'radio'
-            // Direcciones: Derecha (1,0), Izquierda (-1,0), Arriba (0,1), Abajo (0,-1)
             int[] dirX = { 1, -1, 0, 0 };
             int[] dirZ = { 0, 0, 1, -1 };
 
@@ -180,10 +171,10 @@ using System.Collections.Generic;
                     int nx = cx + dirX[d] * paso;
                     int nz = cz + dirZ[d] * paso;
 
-                    // Verificamos que no se salga de los l�mites de la grilla
+
                     if (!Esta_Dentro_Del_Tablero(nx, nz))
                     {
-                        break; // Cortamos este brazo si llegamos al borde
+                        break; 
                     }
 
                     Celda celdaVecina = Obtener_Celda(nx, nz);
@@ -237,8 +228,9 @@ using System.Collections.Generic;
             return vecinas;
         }
 
-                public List<Celda> Obtener_Todas_Las_Celdas()
-        {
+         public List<Celda> Obtener_Todas_Las_Celdas()
+         { 
+        
             List<Celda> todas = new List<Celda>(ancho_x * ancho_z);
 
             for (int i = 0; i < ancho_x; i++)

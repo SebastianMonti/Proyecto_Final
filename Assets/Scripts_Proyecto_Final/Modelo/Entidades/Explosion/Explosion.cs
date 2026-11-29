@@ -7,7 +7,6 @@ public class Explosion : Entidad
     public Explosion(int daño)
     {
         this.daño = daño;
-        //this.entidade = new Presentador_Explosion(new Vista_Explosion());
         this.entidade = new Presentador_Explosion();
 
     }
@@ -22,10 +21,6 @@ public class Explosion : Entidad
         return c.TieneExplosion();
     }
 
-    public void Ejecutar_Funcionalidad(Controlador_Entidades c)
-    {
-        // Reservado si necesitás ejecutar lógica extra en el controlador
-    }
 
     public  override void Dibujar( int Pos_X, int Pos_Z)
     {

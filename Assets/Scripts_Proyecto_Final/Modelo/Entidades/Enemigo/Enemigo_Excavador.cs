@@ -55,7 +55,7 @@ public class Enemigo_Excavador : Enemigo
         int actualX = celda_actual.Obtener_Posicion_X();
         int actualZ = celda_actual.Obtener_Posicion_Z();
 
-        // Avanzar en linea recta, manteniendo la direccion actual
+      
         if (dirX != 0 || dirZ != 0)
         {
             Celda siguiente = tablero.Obtener_Celda(actualX + dirX, actualZ + dirZ);
@@ -66,7 +66,6 @@ public class Enemigo_Excavador : Enemigo
             }
         }
 
-        // Si no puede seguir su direccion actual, que elija otra celda vecina
         List<Celda> vecinas = tablero.Obtener_Celdas_Vecinas(celda_actual);
         List<Celda> libres = new List<Celda>();
 

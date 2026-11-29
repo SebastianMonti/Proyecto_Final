@@ -6,13 +6,12 @@ public class Controlador_Trivia
     int dificultad;
 
     public Estado_Trivia Estado = Estado_Trivia.Inactiva;
-    public int Ganancias;         // G: lo ganado en la ronda
-    public int GananciasFinales;   // 2G, G/2 o G
+    public int Ganancias;         
+    public int GananciasFinales;   
     public bool Participo;
     public bool Acerto;
     public Pregunta Pregunta_Actual;
 
-    // Cuánto hay que sumar (o restar) al saldo
     public int Ajuste (){
         return GananciasFinales - Ganancias;
     }
@@ -24,11 +23,11 @@ public class Controlador_Trivia
     public void Iniciar(int ganancias, int ronda)
     {
         Ganancias = ganancias;
-        dificultad = ronda;                 // ronda 1..50 = dificultad 1..50
+        dificultad = ronda;                 
         Participo = false;
         Acerto = false;
         Pregunta_Actual = null;
-        Estado = Estado_Trivia.Decidiendo;  // se decide ANTES de ver la pregunta
+        Estado = Estado_Trivia.Decidiendo; 
     }
 
     public void No_Participar()
@@ -47,7 +46,6 @@ public class Controlador_Trivia
         {
             if (pregunta == null)
             {
-                // no hay pregunta de ningún origen: se trata como no participar
                 Participo = false;
                 GananciasFinales = Ganancias;
                 Estado = Estado_Trivia.Resultado;

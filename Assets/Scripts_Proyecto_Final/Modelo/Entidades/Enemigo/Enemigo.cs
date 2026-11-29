@@ -13,7 +13,6 @@ public abstract class Enemigo : Entidad
     protected Controlador_Entidades controlador_entidades;
     protected Ronda ronda_manager;
 
-    // Est�tico para que varios enemigos movi�ndose en el mismo frame no elijan la misma direcci�n
     protected static Random rnd = new Random();
 
     public virtual Celda Mover()
@@ -60,7 +59,7 @@ public abstract class Enemigo : Entidad
 
     public virtual void Reaccionar_A_Moneda(Moneda m)
     {
-        // Vac�o por defecto; Enemigo_Avaro lo sobreescribe
+        // vacio, solo Enemigo_Avaro lo sobreescribe
     }
     public bool Esta_Vivo => Puntos_de_Vida > 0;
 

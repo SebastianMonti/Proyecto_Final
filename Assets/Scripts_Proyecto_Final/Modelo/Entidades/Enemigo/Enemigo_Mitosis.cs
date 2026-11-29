@@ -4,12 +4,11 @@ using UnityEngine;
 
 public class Enemigo_Mitosis : Enemigo
 {
-    // Lo asigna Prueba.cs: avisa a la ronda que nació un enemigo nuevo
     public static Action<Enemigo> Registrador;
 
     const int GENERACION_MAXIMA = 2;
     static readonly int[] VIDA = { 30, 16, 8 };
-    static readonly int[] MONEDAS = { 0, 0, 2 };
+    static readonly int[] MONEDAS = { 0, 1, 2 };
     static readonly float[] ESCALA = { 1f, 0.75f, 0.55f };
 
     protected Presentador_Enemigo_Mitosis presentador;
@@ -55,11 +54,10 @@ public class Enemigo_Mitosis : Enemigo
 
     public override void Decrementar_Vida(int Danio_Recibido)
     {
-        // La limpieza de fin de ronda mata con int.MaxValue: ahí NO se divide
+       
         bool esLimpieza = Danio_Recibido == int.MaxValue;
         bool morira = Puntos_de_Vida - Danio_Recibido <= 0;
 
-        // Los hijos se crean ANTES de morir, para que la ronda nunca vea "sin enemigos"
         if (morira && !esLimpieza && !dividido && generacion < GENERACION_MAXIMA)
         {
             dividido = true;

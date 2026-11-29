@@ -14,7 +14,7 @@ public class Vista_Moneda_Cobre : Vista_Entidades
         }
         else
         {
-            // Respaldo visual si todavía no creaste "Moneda_Cobre" en Assets/Resources
+            
             referenciaVisual = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
             referenciaVisual.transform.SetParent(transform);
             referenciaVisual.transform.localScale = new Vector3(0.5f, 0.1f, 0.5f);
@@ -23,7 +23,7 @@ public class Vista_Moneda_Cobre : Vista_Entidades
         }
 
         referenciaVisual.transform.localPosition = Vector3.zero;
-        gameObject.SetActive(false); // Queda oculta hasta que muera el enemigo
+        gameObject.SetActive(false); 
     }
 
     public void Dibujar(int posX, int posZ)
@@ -34,12 +34,12 @@ public class Vista_Moneda_Cobre : Vista_Entidades
 
     public override void Mover(int posX, int posZ)
     {
-        // La moneda no se mueve
+       
     }
 
     public override void Eliminar()
     {
-        Destroy(gameObject); // Destruye el contenedor y el modelo visual hijo al agarrarla
+        Destroy(gameObject); 
     }
 }
 

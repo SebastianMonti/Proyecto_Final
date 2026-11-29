@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Vista_Enemigo_Tanque : Vista_Enemigo
 {
-    [SerializeField, Min(0.1f)] private float intervaloMovimiento = 1.4f; // El doble de lento que el básico (0.7f)
+    [SerializeField, Min(0.1f)] private float intervaloMovimiento = 1.4f; 
     private Presentador_Enemigo_Tanque presentador;
     private float tiempoAcumulado;
 

@@ -9,37 +9,6 @@ public static class Servicio_Guardado
         return PlayerPrefs.HasKey(CLAVE);
     }
 
-    /*
-    public static void Guardar(Datos_A_Cargar datos)
-    {
-        string json = JsonUtility.ToJson(datos);
-        Debug.Log("Guardando: " + json);
-        PlayerPrefs.SetString(CLAVE, json);
-        PlayerPrefs.Save();
-    }
-
-    public static Datos_A_Cargar Cargar()
-    {
-        if (!Existe_Partida()) 
-            return null;
-
-        try
-        {
-            var d = JsonUtility.FromJson<Datos_A_Cargar>(PlayerPrefs.GetString(CLAVE));
-            return Validar(d) ? d : null;
-        }
-        catch (System.Exception)
-        {
-            return null;   // dato corrupto: se ignora
-        }
-    }
-
-    public static void Borrar()
-    {
-        PlayerPrefs.DeleteKey(CLAVE);
-        PlayerPrefs.Save();
-    }
-     */
     static bool Validar(Datos_A_Cargar d)
     {
         if (d == null || d.version != 1 || d.ronda < 1 || d.dinero < 0) 
@@ -52,7 +21,6 @@ public static class Servicio_Guardado
         return true;
     }
    
-
     public static void Guardar(Datos_A_Cargar datos)
     {
         string json = JsonUtility.ToJson(datos);

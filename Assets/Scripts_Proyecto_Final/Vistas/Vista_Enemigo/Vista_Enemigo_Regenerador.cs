@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class Vista_Enemigo_Regenerador : Vista_Enemigo
 {
-    [SerializeField, Min(0.1f)] private float intervaloMovimiento = 0.7f;   // igual que el básico
-    [SerializeField, Min(0.1f)] private float intervaloRegeneracion = 5f;   // cada cuántos segundos se cura
+    [SerializeField, Min(0.1f)] private float intervaloMovimiento = 0.7f;   
+    [SerializeField, Min(0.1f)] private float intervaloRegeneracion = 5f;  
 
     private Presentador_Enemigo_Regenerador presentador;
     private float tiempoMovimiento;

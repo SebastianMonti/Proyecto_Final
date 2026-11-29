@@ -15,6 +15,7 @@ public class Fabrica_Enemigos
     {
         creadores = new List<Func<Celda, Enemigo>>
         {
+            celda => new Enemigo_Salta(celda, t, g, c, p),
             celda => new Enemigo_Mitosis(celda, t, g, c),
             celda => new Enemigo_Regenerador(celda, t, g, c),
             celda => new Enemigo_Basico(celda, t, g, c),

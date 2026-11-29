@@ -13,7 +13,7 @@ public class Enemigo_Avaro : Enemigo
         Generador_Monedas generadorMonedas,
         Controlador_Entidades controladorEntidades)
     {
-        Puntos_de_Vida = 35; // M�s resistente al aparecer reci�n en ronda 11
+        Puntos_de_Vida = 35; 
         celda_actual = celdaInicial;
         celda_actual.Establecer_Entidad(this);
 
@@ -36,7 +36,6 @@ public class Enemigo_Avaro : Enemigo
     {
         Celda celdaMoneda = tablero.Obtener_Celda_Moneda_Mas_Cercana(celda_actual);
 
-        // Si no hay monedas disponibles en el mapa, se mueve aleatorio como el b�sico
         if (celdaMoneda == null)
         {
             return base.Mover();
@@ -91,7 +90,8 @@ public class Enemigo_Avaro : Enemigo
 
     public override void Reaccionar_A_Moneda(Moneda m)
     {
-        if (m == null) return;
+        if (m == null) 
+            return;
 
         m.Atrapada();
         Debug.Log("Enemigo_Avaro elimino una moneda del tablero.");

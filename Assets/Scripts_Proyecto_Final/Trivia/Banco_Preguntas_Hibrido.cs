@@ -111,7 +111,6 @@ public class Banco_Preguntas_Hibrido : IProveedor_Preguntas
     {
        
         if (req == null) return;
-        //Debug.Log($"[IA] Esperando... isDone={req.isDone}");
 
         bool terminado = false;
 

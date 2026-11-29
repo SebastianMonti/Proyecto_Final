@@ -58,7 +58,6 @@ public class Vista_Enemigo_Fantasma : Vista_Enemigo
     {
         if (presentador == null) return;
 
-        // 1. Ciclo de movimiento en la grilla
         tiempoAcumuladoMovimiento += Time.deltaTime;
         if (tiempoAcumuladoMovimiento >= intervaloMovimiento)
         {
@@ -66,7 +65,6 @@ public class Vista_Enemigo_Fantasma : Vista_Enemigo
             presentador.Mover();
         }
 
-        // 2. Ciclo periódico de invisibilidad
         Actualizar_Visibilidad();
     }
 

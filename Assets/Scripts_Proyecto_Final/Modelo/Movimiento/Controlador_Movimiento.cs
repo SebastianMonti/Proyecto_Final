@@ -16,7 +16,7 @@ public class Controlador_Movimiento
         this.controladorEntidades = controladorEntidades
             ?? throw new ArgumentNullException(nameof(controladorEntidades));
     }
-    //actualizar_posicion
+   
     public bool Mover(Direccion direccion)
     {
         if (direccion == null)

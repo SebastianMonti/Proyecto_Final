@@ -66,7 +66,7 @@ public class Vista_Pozo : Vista_Entidades
 
     public override void Mover(int posX, int posZ)
     {
-        // El pozo no se mueve
+        
     }
 
     public override void Eliminar()

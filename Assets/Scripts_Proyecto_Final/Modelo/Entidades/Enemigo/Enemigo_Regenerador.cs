@@ -35,8 +35,6 @@ public class Enemigo_Regenerador : Enemigo
             Lista_Monedas.Add(new Moneda_Cobre());
         }
     }
-
-    // Lo llama el presentador cada cierto tiempo (lo marca la vista)
     public void Regenerar()
     {
         if (Puntos_de_Vida <= 0 || Puntos_de_Vida >= vidaMaxima) return;

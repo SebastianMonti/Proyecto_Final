@@ -14,7 +14,7 @@ public class Enemigo_Evasivo : Enemigo
         Controlador_Entidades controladorEntidades,
         Personaje jugador)
     {
-        Puntos_de_Vida = 40; // M�s vida que el b�sico (20)
+        Puntos_de_Vida = 40; 
         celda_actual = celdaInicial;
         celda_actual.Establecer_Entidad(this);
 
@@ -26,7 +26,6 @@ public class Enemigo_Evasivo : Enemigo
         presentador = new Presentador_Enemigo_Evasivo(this);
         presentador.dibujar(celda_actual.Obtener_Posicion_X(), celda_actual.Obtener_Posicion_Z());
 
-        // Recompensa un poco mayor al tener m�s vida (o pod�s cambiarlo a Moneda_Plata si ya la ten�s)
         Lista_Monedas = new List<Moneda>();
         for (int i = 0; i < 5; i++)
         {
@@ -54,7 +53,7 @@ public class Enemigo_Evasivo : Enemigo
 
             foreach (Celda candidata in vecinas)
             {
-                // Evita pisar otro enemigo o meterse encima del jugador
+                
                 if (candidata.Hay_Enemigo() || candidata == celdaJugador || candidata.Hay_Pozo())
                 {
                     continue;
