@@ -33,6 +33,8 @@ public class Enemigo_Regenerador : Enemigo
         for (int i = 0; i < 5; i++)
         {
             Lista_Monedas.Add(new Moneda_Cobre());
+            Lista_Monedas.Add(new Moneda_Plata());
+            Lista_Monedas.Add(new Moneda_Oro());
         }
     }
     public void Regenerar()
@@ -44,7 +46,7 @@ public class Enemigo_Regenerador : Enemigo
     public override void Decrementar_Vida(int Danio_Recibido)
     {
         base.Decrementar_Vida(Danio_Recibido);
-        Debug.Log($"Enemigo_Regenerador recibió {Danio_Recibido} de daño. Vida actual: {Puntos_de_Vida}");
+        Debug.Log($"Enemigo_Regenerador recibiï¿½ {Danio_Recibido} de daï¿½o. Vida actual: {Puntos_de_Vida}");
 
         if (Puntos_de_Vida <= 0)
         {

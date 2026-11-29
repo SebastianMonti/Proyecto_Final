@@ -50,6 +50,8 @@ public class Enemigo_Mitosis : Enemigo
         for (int i = 0; i < MONEDAS[generacion]; i++)
         {
             Lista_Monedas.Add(new Moneda_Cobre());
+            Lista_Monedas.Add(new Moneda_Plata());
+            Lista_Monedas.Add(new Moneda_Oro());
         }
     }
 
