@@ -55,6 +55,8 @@ public class Controlador_Entidades
 
         controlador_colisiones.Registrar_Colision<Explosion, Enemigo_Salta>(
             Colision_Explosion_Enemigo);
+        controlador_colisiones.Registrar_Colision<Explosion, Enemigo_Excavador>(
+            Colision_Explosion_Enemigo);
     }
 
     public void Chequear_Colision(Entidad movil, Celda celda)
