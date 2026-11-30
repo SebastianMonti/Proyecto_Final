@@ -1,0 +1,18 @@
+Paso a paso para abrirlo desde WebGL
+
+1. Descomprimir y acceder a la carpeta WebGL
+2. Desde la carpeta, hacer click derecho y seleccionar la opción de abrir una terminal
+3. Ingresar en la termina el siguiente comando "python -m http.server 8000" (sin las comillas)
+	(este paso requiere haber instalado previamente Python en el dispositivo)
+4. Tras ingresar el comando, debería mostrarse un mensaje tal que asi
+	
+	Serving HTTP on :: port 8000 ([http://[::]:8000/](http://[::]:8000/)) …
+
+   Eso significa que se levanto un servidor local exitosamente
+
+5. Abrir el Navegador e ingresar en la barra de búsqueda el siguiente comando "http://localhost:8000" (sin las comillas)
+
+6. Si todo se llevo a cabo de manera correcta, debería poder verse el juego funcionando y listo para jugar.
+	
+	(Hay problemas en como se ve, sospechamos que por la resolución de cada pantalla)
+	(A sofi a seba y a mi hay cosas que se nos ven distintas, pero el juego como tal funciona)
