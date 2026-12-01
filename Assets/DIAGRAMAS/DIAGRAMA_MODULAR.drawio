@@ -1,0 +1,670 @@
+<mxfile host="app.diagrams.net" agent="Copilot">
+  <diagram id="diagrama-v3" name="Diagrama modular">
+    <mxGraphModel dx="3071" dy="1449" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4710" pageHeight="4182" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="panel_modelo" parent="1" style="swimlane;startSize=38;rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;verticalAlign=top;connectable=0;" value="MODELO" vertex="1">
+          <mxGeometry height="4077" width="1120" x="30" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_logica" parent="1" style="swimlane;startSize=38;rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;verticalAlign=top;connectable=0;" value="LOGICA Y SISTEMAS" vertex="1">
+          <mxGeometry height="3339" width="1120" x="1205" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_presentadores" parent="1" style="swimlane;startSize=38;rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontStyle=1;verticalAlign=top;connectable=0;" value="PRESENTADORES" vertex="1">
+          <mxGeometry height="3683" width="740" x="2380" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_vistas" parent="1" style="swimlane;startSize=38;rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontStyle=1;verticalAlign=top;connectable=0;" value="VISTAS" vertex="1">
+          <mxGeometry height="3607" width="1500" x="3175" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Prueba&lt;/b&gt;&lt;hr&gt;private Vista_Tiempo_Ronda vistaTiempoRonda&lt;br&gt;private Controlador_Explosiones controladorExplosiones&lt;br&gt;private Ronda_Manager manager&lt;br&gt;private Presentador_Trivia presentadorTrivia&lt;br&gt;private Presentador_Menu presentadorMenu&lt;br&gt;private Presentador_Tienda presentadorTienda&lt;br&gt;private Presentador_Impuestos presentadorImpuestos&lt;br&gt;private Presentador_Fin_Juego presentadorFinJuego&lt;br&gt;private Presentador_Jugando presentadorJugando&lt;br&gt;private Banco_Preguntas_Hibrido banco&lt;br&gt;private Vista_Tablero vistaTablero&lt;br&gt;void Start()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Prueba.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="438" width="350" x="1215" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Archivo_Localizacion&lt;/b&gt;&lt;hr&gt;public List&amp;lt;Entrada_Localizacion&amp;gt; entradas = new List&amp;lt;Entrada_Localizacion&amp;gt;()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Idioma/Archivo_Localizacion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1595" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Idioma_Juego&lt;/b&gt; &lt;i&gt;?enumeration?&lt;/i&gt;&lt;hr&gt;Espanol&lt;br&gt;Ingles&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Idioma/Archivo_Localizacion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1975" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Entrada_Localizacion&lt;/b&gt;&lt;hr&gt;public string clave&lt;br&gt;public string texto&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Idioma/Entrada_Localizacion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1595" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Servicio_Localizacion&lt;/b&gt;&lt;hr&gt;public static Servicio_Localizacion Instancia&lt;br&gt;private Idioma_Juego idiomaInicial = Idioma_Juego.Espanol&lt;br&gt;private readonly Dictionary&amp;lt;string, string&amp;gt; textos = new Dictionary&amp;lt;string, string&amp;gt;()&lt;br&gt;public Idioma_Juego IdiomaActual&lt;br&gt;public event Action OnIdiomaCambiado&lt;br&gt;private void Awake()&lt;br&gt;public void CargarIdioma(Idioma_Juego idioma)&lt;br&gt;private string ObtenerNombreArchivo(Idioma_Juego idioma)&lt;br&gt;public string Obtener(string clave)&lt;br&gt;public string Obtener(string clave, params object[] args)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Idioma/Servicio_Localizacion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="438" width="350" x="1975" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Datos_A_Cargar&lt;/b&gt;&lt;hr&gt;public int version = 1&lt;br&gt;public int ronda&lt;br&gt;public int dinero&lt;br&gt;public int proximoImpuesto&lt;br&gt;public int[] nivelesMejoras&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Juego/Datos_A_Cargar.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="1595" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Estadisticas&lt;/b&gt;&lt;hr&gt;public int radio&lt;br&gt;public int da�o&lt;br&gt;public float tiempo_extra&lt;br&gt;public float velocidad&lt;br&gt;public float Suerte&lt;br&gt;public int monedas_actuales&lt;br&gt;private int nivel_radio = 1&lt;br&gt;private int costo_radio = 20&lt;br&gt;private int nivel_da�o = 1&lt;br&gt;private int costo_da�o = 25&lt;br&gt;private int nivel_tiempo = 1&lt;br&gt;private int costo_tiempo = 30&lt;br&gt;private int nivel_velocidad = 1&lt;br&gt;private int costo_velocidad = 35&lt;br&gt;private int nivel_suerte = 1&lt;br&gt;private int costo_suerte = 40&lt;br&gt;public Estadisticas()&lt;br&gt;public void Sumar_Monedas(int cantidad)&lt;br&gt;public int Obtener_Radio()&lt;br&gt;public int Obtener_Da�o()&lt;br&gt;public float Obtener_Tiempo()&lt;br&gt;public float Obtener_Tiempo_Extra()&lt;br&gt;public float Obtener_Suerte()&lt;br&gt;public int Obtener_Monedas()&lt;br&gt;public int Obtener_Costo_Radio()&lt;br&gt;public int Obtener_Costo_Da�o()&lt;br&gt;public int Obtener_Costo_Tiempo()&lt;br&gt;public int Obtener_Costo_Velocidad()&lt;br&gt;public int Obtener_Costo_Suerte()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Juego/estadistica.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="724" width="350" x="1215" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Servicio_Guardado&lt;/b&gt;&lt;hr&gt;const string CLAVE = &amp;quot;partida_v1&amp;quot;&lt;br&gt;public static bool Existe_Partida()&lt;br&gt;static bool Validar(Datos_A_Cargar d)&lt;br&gt;public static void Guardar(Datos_A_Cargar datos)&lt;br&gt;public static Datos_A_Cargar Cargar()&lt;br&gt;public static void Borrar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Juego/Servicio_Guardado.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="240" width="350" x="1595" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Cargador_Rondas&lt;/b&gt;&lt;hr&gt;const int RONDA_FINAL = 50&lt;br&gt;const int MAX_HORDA = 25&lt;br&gt;readonly Fabrica_Enemigos fabrica&lt;br&gt;readonly Tablero tablero&lt;br&gt;public Cargador_Rondas(Fabrica_Enemigos fabrica, Tablero tablero)&lt;br&gt;public DatosRonda ObtenerDatosRonda(int n)&lt;br&gt;public static int CalcularImpuesto(int k)&lt;br&gt;public bool EsUltimaRonda(int n)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Rondas/Cargador_Rondas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="1975" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;DatosRonda&lt;/b&gt;&lt;hr&gt;public int Numero&lt;br&gt;public int CantidadHorda&lt;br&gt;public bool EsRondaDeImpuesto&lt;br&gt;public int Impuesto&lt;br&gt;public List&amp;lt;Enemigo&amp;gt; horda&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Rondas/Datos_Ronda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="1595" y="908" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Fabrica_Enemigos&lt;/b&gt;&lt;hr&gt;readonly List&amp;lt;Func&amp;lt;Celda, Enemigo&amp;gt;&amp;gt; creadores&lt;br&gt;public int CantidadTipos&lt;br&gt;public Fabrica_Enemigos(Tablero t, Generador_Monedas g, Controlador_Entidades c, Personaje p)&lt;br&gt;public Enemigo Crear(int indiceTipo, Celda celda)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Rondas/Fabrica_Enemigos.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="262" width="350" x="1975" y="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Fase&lt;/b&gt; &lt;i&gt;?enumeration?&lt;/i&gt;&lt;hr&gt;Batalla&lt;br&gt;Trivia&lt;br&gt;Tienda&lt;br&gt;Impuestos&lt;br&gt;FinJuego&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Rondas/Ronda_Manager.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="1595" y="1132" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Ronda_Manager&lt;/b&gt;&lt;hr&gt;const float DURACION_BASE = 20f&lt;br&gt;public bool EsVictoria&lt;br&gt;readonly Cargador_Rondas cargador&lt;br&gt;readonly Estadisticas stats&lt;br&gt;readonly Controlador_Trivia trivia&lt;br&gt;public Tienda tienda&lt;br&gt;int ultimoSegundoMostrado = -1&lt;br&gt;public int Numero&lt;br&gt;public Ronda Ronda_Actual&lt;br&gt;public Generador_Monedas generadorMonedas&lt;br&gt;public Banco_Preguntas_Hibrido banco&lt;br&gt;Ronda ronda&lt;br&gt;int numero = 1&lt;br&gt;int saldoInicialRonda&lt;br&gt;public Fase Fase&lt;br&gt;public Ronda_Manager(Cargador_Rondas cargador, Estadisticas stats, Controlador_Trivia trivia, Tienda tienda)&lt;br&gt;public void Iniciar_Partida()&lt;br&gt;public void Iniciar_Ronda()&lt;br&gt;public void Actualizar(float dt)&lt;br&gt;public void Avanzar_Ronda()&lt;br&gt;public void Terminar_Trivia()&lt;br&gt;public void Terminar_Tienda()&lt;br&gt;public int Obtener_Impuesto_Actual()&lt;br&gt;public bool Intentar_Pagar_Impuesto()&lt;br&gt;void Guardar_Progreso()&lt;br&gt;public void Continuar_Partida(Datos_A_Cargar d)&lt;br&gt;public void Registrar_Enemigo_Extra(Enemigo e)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Logica_Rondas/Ronda_Manager.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="768" width="350" x="1215" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Controlador_Explosiones&lt;/b&gt;&lt;hr&gt;private float acumulador_tiempo&lt;br&gt;private Estadisticas estadisticas&lt;br&gt;private Personaje personaje&lt;br&gt;private Tablero tablero&lt;br&gt;private Controlador_Entidades controlador_entidades&lt;br&gt;public bool Pausado&lt;br&gt;public Controlador_Explosiones( Estadisticas estadisticas, Personaje personaje, Tablero tablero, Controlador_Entidades controlador_entidades)&lt;br&gt;public void Actualizar(float delta)&lt;br&gt;public void Explotar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Colisiones/Controlador_Explosiones.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="372" width="350" x="420" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;IManejador_Colision&lt;/b&gt; &lt;i&gt;?interface?&lt;/i&gt;&lt;hr&gt;void Manejar_Colision(Entidad a, Entidad b)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Colisiones/IManejador_Colision.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="800" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Manejador_Colision&lt;/b&gt;&lt;hr&gt;private Action&amp;lt;TA, TB&amp;gt; action&lt;br&gt;public Manejador_Colision(Action&amp;lt;TA, TB&amp;gt; accion)&lt;br&gt;public void Manejar_Colision(Entidad a, Entidad b)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Colisiones/Manejador_Colision.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="800" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Controlador_Entidades&lt;/b&gt;&lt;hr&gt;private readonly Controlador_Colisiones controlador_colisiones&lt;br&gt;private readonly Estadisticas estadisticas&lt;br&gt;public Controlador_Entidades(Estadisticas estadisticas = null)&lt;br&gt;public void Chequear_Colision(Entidad movil, Celda celda)&lt;br&gt;private void Colision_Personaje_Moneda_Cobre(Personaje personaje, Moneda_Cobre moneda)&lt;br&gt;private void Colision_Personaje_Moneda_Plata(Personaje personaje, Moneda_Plata moneda)&lt;br&gt;private void Colision_Personaje_Moneda_Oro(Personaje personaje, Moneda_Oro moneda)&lt;br&gt;private void Colision_Explosion_Enemigo(Explosion explosion, Enemigo enemigo)&lt;br&gt;private void Colision_EnemigoAvaro_Moneda_Cobre(Enemigo_Avaro avaro, Moneda_Cobre moneda)&lt;br&gt;private void Colision_EnemigoAvaro_Moneda_Plata(Enemigo_Avaro avaro, Moneda_Plata moneda)&lt;br&gt;private void Colision_EnemigoAvaro_Moneda_Oro(Enemigo_Avaro avaro, Moneda_Oro moneda)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Controlador_Entidades.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="592" width="350" x="40" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Avaro&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Avaro presentador&lt;br&gt;public Enemigo_Avaro( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override Celda Mover()&lt;br&gt;public override void Reaccionar_A_Moneda(Moneda m)&lt;br&gt;public override void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Avaro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="372" width="350" x="420" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Entidad&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected Celda celda&lt;br&gt;protected Presentador_Entidades entidade&lt;br&gt;public abstract void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Entidad.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="800" y="2094" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Explosion&lt;/b&gt;&lt;hr&gt;private int da�o&lt;br&gt;public Explosion(int da�o)&lt;br&gt;public int Obtener_Da�o()&lt;br&gt;public bool Verificar_Tipo_Entidad(Celda c)&lt;br&gt;public override void Dibujar( int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Explosion/Explosion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="420" y="2210" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Generador_Monedas&lt;/b&gt;&lt;hr&gt;private Tablero tablero&lt;br&gt;private Random suerte&lt;br&gt;private Estadisticas estadisticas&lt;br&gt;private readonly List&amp;lt;Moneda&amp;gt; monedasActivas = new List&amp;lt;Moneda&amp;gt;()&lt;br&gt;public Generador_Monedas( Tablero tablero, Random suerte, Estadisticas estadisticas )&lt;br&gt;public void Generar_Monedas(Celda Celda_Enemigo_Asesinado, Enemigo Enemigo_Asesinado)&lt;br&gt;private void Aplicar_Suerte(List&amp;lt;Moneda&amp;gt; monedas)&lt;br&gt;public void Limpiar_Monedas_Activas()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Moneda/Generador_Monedas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="800" y="2296" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Controlador_Movimiento&lt;/b&gt;&lt;hr&gt;private readonly Tablero tablero&lt;br&gt;private readonly Personaje personaje&lt;br&gt;private readonly Controlador_Entidades controladorEntidades&lt;br&gt;public Controlador_Movimiento( Tablero tablero, Personaje personaje, Controlador_Entidades controladorEntidades)&lt;br&gt;public bool Mover(Direccion direccion)&lt;br&gt;public Celda Obtener_Celda_Personaje()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Movimiento/Controlador_Movimiento.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="800" y="2898" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Direccion&lt;/b&gt;&lt;hr&gt;public static readonly Direccion Arriba = new Direccion(0, 1)&lt;br&gt;public static readonly Direccion Abajo = new Direccion(0, -1)&lt;br&gt;public static readonly Direccion Izquierda = new Direccion(-1, 0)&lt;br&gt;public static readonly Direccion Derecha = new Direccion(1, 0)&lt;br&gt;private readonly int delta_x&lt;br&gt;private readonly int delta_z&lt;br&gt;public Direccion(int delta_x, int delta_z)&lt;br&gt;public int Obtener_Delta_X()&lt;br&gt;public int Obtener_Delta_Z()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Movimiento/Direccion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="372" width="350" x="420" y="3124" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Ronda&lt;/b&gt;&lt;hr&gt;private readonly Personaje personaje&lt;br&gt;private readonly Controlador_Movimiento controladorMovimiento&lt;br&gt;public Ronda(Personaje personaje, Controlador_Movimiento controladorMovimiento)&lt;br&gt;public bool Mover(Direccion direccion)&lt;br&gt;public Celda Obtener_Celda_Personaje()&lt;br&gt;public void Avisar_mori(Celda celda, Entidad entidad)&lt;br&gt;public DatosRonda Datos&lt;br&gt;public float TiempoRestante&lt;br&gt;public int GananciasRonda&lt;br&gt;readonly List&amp;lt;Enemigo&amp;gt; enemigos&lt;br&gt;public bool Terminada&lt;br&gt;public bool SinEnemigos&lt;br&gt;public Ronda(DatosRonda datos, float duracion)&lt;br&gt;public void Agregar_Horda(List&amp;lt;Enemigo&amp;gt; nueva)&lt;br&gt;public void Quitar(Enemigo e)&lt;br&gt;public void Sumar_Ganancias(int v)&lt;br&gt;public void Actualizar_Tiempo(float dt)&lt;br&gt;public int EnemigosVivos&lt;br&gt;public void Limpiar_Enemigos()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Ronda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="614" width="350" x="800" y="3210" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Tablero&lt;/b&gt;&lt;hr&gt;private Celda[, ] tablero&lt;br&gt;private int ancho_x&lt;br&gt;private int ancho_z&lt;br&gt;public Tablero()&lt;br&gt;public Celda Obtener_Celda(int x, int z)&lt;br&gt;public List&amp;lt;Celda&amp;gt; Obtener_Celdas_Libres()&lt;br&gt;public Celda Obtener_Celda_Libre(Celda origen)&lt;br&gt;public Celda Obtener_Celda_Moneda_Mas_Cercana(Celda origen)&lt;br&gt;public List&amp;lt;Celda&amp;gt; Obtener_Celdas_Vecinas(Celda celda)&lt;br&gt;public List&amp;lt;Celda&amp;gt; Obtener_Celdas_En_Cruz(Celda centro, int radio)&lt;br&gt;public bool Esta_Dentro_Del_Tablero(int x, int z)&lt;br&gt;public int Obtener_Ancho_X()&lt;br&gt;public int Obtener_Ancho_Z()&lt;br&gt;public List&amp;lt;Celda&amp;gt; Obtener_Celdas_Vecinas_Diagonales(Celda celda)&lt;br&gt;public List&amp;lt;Celda&amp;gt; Obtener_Todas_Las_Celdas()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Tablero/Tablero.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="570" width="350" x="420" y="3524" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Alfil&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Alfil(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Alfil.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Avaro&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Avaro(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Avaro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2390" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Basico&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Basico(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Basico.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Evasivo&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Evasivo(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Evasivo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2390" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Excavador&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Excavador(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Excavador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Fantasma&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Fantasma(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Fantasma.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2390" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Mitosis&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Mitosis(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Mitosisi.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Regenerador&lt;/b&gt;&lt;hr&gt;private readonly Enemigo_Regenerador regenerador&lt;br&gt;public Presentador_Enemigo_Regenerador(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public void Regenerar()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Regenerador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="2390" y="1062" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Salta&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Salta(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Salta.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="1084" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo_Tanque&lt;/b&gt;&lt;hr&gt;public Presentador_Enemigo_Tanque(Enemigo ene) : base(ene)&lt;br&gt;public override void Mover()&lt;br&gt;public override void dibujar(int PosX, int PosZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo_Tanque.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="2770" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Moneda_Cobre&lt;/b&gt;&lt;hr&gt;private readonly Vista_Moneda_Cobre vista1&lt;br&gt;public Presentador_Moneda_Cobre()&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_Monedas/Presentador_Moneda_Cobre.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2390" y="1598" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Moneda_Oro&lt;/b&gt;&lt;hr&gt;private readonly Vista_Moneda_Oro vista1&lt;br&gt;public Presentador_Moneda_Oro()&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_Monedas/Presentador_Moneda_Oro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2770" y="1724" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Moneda_Plata&lt;/b&gt;&lt;hr&gt;private readonly Vista_Moneda_Plata vista1&lt;br&gt;public Presentador_Moneda_Plata()&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_Monedas/Presentador_Moneda_Plata.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2390" y="1822" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Pozo&lt;/b&gt;&lt;hr&gt;private readonly Pozo modelo&lt;br&gt;private readonly Vista_Pozo vista&lt;br&gt;public Presentador_Pozo(Pozo modelo)&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public void Notificar_Tiempo_Agotado()&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_Otros/Presentador_Pozo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="240" width="350" x="2770" y="1948" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Entidades&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected Vista_Entidades vista&lt;br&gt;protected Entidad entidad&lt;br&gt;public abstract void dibujar(int Pos_X, int Pos_Z)&lt;br&gt;public abstract void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Entidades.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2390" y="2046" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Fin_Juego&lt;/b&gt;&lt;hr&gt;private readonly Ronda_Manager manager&lt;br&gt;private readonly Vista_Fin_Juego vista&lt;br&gt;private readonly Action alReiniciar&lt;br&gt;private bool estabaEnFinJuego&lt;br&gt;public Presentador_Fin_Juego(Ronda_Manager manager, Vista_Fin_Juego vista, Action alReiniciar)&lt;br&gt;public void Actualizar()&lt;br&gt;private void ManejarReiniciar()&lt;br&gt;public void Dispose()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Fin_Juego.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="306" width="350" x="2770" y="2216" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Impuestos&lt;/b&gt;&lt;hr&gt;private readonly Ronda_Manager manager&lt;br&gt;private readonly Vista_Impuestos vista&lt;br&gt;private bool estabaEnImpuestos&lt;br&gt;public Presentador_Impuestos(Ronda_Manager manager, Vista_Impuestos vista)&lt;br&gt;public void Actualizar()&lt;br&gt;private void ManejarPago()&lt;br&gt;public void Dispose()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Impuesto.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="262" width="350" x="2390" y="2270" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Jugando&lt;/b&gt;&lt;hr&gt;private readonly Ronda_Manager manager&lt;br&gt;private readonly Estadisticas estadisticas&lt;br&gt;private readonly Vista_Tiempo_Ronda vista&lt;br&gt;private int ultimaPlata = int.MinValue&lt;br&gt;private int ultimaRonda = int.MinValue&lt;br&gt;private int ultimoTiempo = int.MinValue&lt;br&gt;private bool ultimaVisibilidad = false&lt;br&gt;public Presentador_Jugando(Ronda_Manager manager, Estadisticas estadisticas, Vista_Tiempo_Ronda vista)&lt;br&gt;private void ManejarIdiomaCambiado()&lt;br&gt;public void Actualizar()&lt;br&gt;private void ReiniciarCache()&lt;br&gt;public void Dispose()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Jugando.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="2770" y="2550" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Menu&lt;/b&gt;&lt;hr&gt;private readonly Vista_Menu _vistaMenu&lt;br&gt;private readonly Vista_Seleccionar_Idioma _vistaIdioma&lt;br&gt;private readonly Ronda_Manager _rondaManager&lt;br&gt;public event Action OnPartidaIniciada&lt;br&gt;public Presentador_Menu( Vista_Menu vistaMenu, Vista_Seleccionar_Idioma vistaIdioma, Ronda_Manager rondaManager)&lt;br&gt;private void SuscribirEventos()&lt;br&gt;private void ManejarJugar()&lt;br&gt;private void ManejarSeleccionarIdioma()&lt;br&gt;private void ManejarContinuar()&lt;br&gt;private void ManejarVolverAlMenu()&lt;br&gt;void RefrescarContinuar()&lt;br&gt;public void ActualizarTextosMenu()&lt;br&gt;public void Dispose()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Menu.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="438" width="350" x="2390" y="2560" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Personaje&lt;/b&gt;&lt;hr&gt;private readonly Controlador_Movimiento controladorMovimiento&lt;br&gt;public Presentador_Personaje(Personaje jugador)&lt;br&gt;public void CambiarDireccion(Direccion direccion)&lt;br&gt;private void ActualizarVista()&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Personaje.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="306" width="350" x="2770" y="2972" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Tienda&lt;/b&gt;&lt;hr&gt;private static readonly string[] IdsMejoras =&lt;br&gt;private static readonly string[] ClavesNombre =&lt;br&gt;private readonly Tienda tienda&lt;br&gt;private readonly Estadisticas stats&lt;br&gt;private readonly Ronda_Manager manager&lt;br&gt;private readonly Vista_Tienda vista&lt;br&gt;private bool estabaEnTienda&lt;br&gt;public Presentador_Tienda(Tienda tienda, Estadisticas stats, Ronda_Manager manager, Vista_Tienda vista)&lt;br&gt;public void Actualizar()&lt;br&gt;private void ManejarCompra(string idMejora)&lt;br&gt;private void ManejarContinuar()&lt;br&gt;private Datos_Mejora_Tienda[] ConstruirDatosMejoras()&lt;br&gt;public void Dispose()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Tienda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="482" width="350" x="2390" y="3026" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Trivia&lt;/b&gt;&lt;hr&gt;private readonly Controlador_Trivia trivia&lt;br&gt;private readonly Ronda_Manager manager&lt;br&gt;private readonly Vista_Trivia vista&lt;br&gt;private Estado_Trivia ultimoEstado = Estado_Trivia.Inactiva&lt;br&gt;public Presentador_Trivia(Controlador_Trivia trivia, Ronda_Manager manager, Vista_Trivia vista)&lt;br&gt;public void Actualizar()&lt;br&gt;private void Armar_Resultado()&lt;br&gt;public void Al_Participar()&lt;br&gt;public void Al_No_Participar()&lt;br&gt;public void Al_Responder(int indice)&lt;br&gt;public void Al_Continuar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/Presentador_Trivia.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="2770" y="3306" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;public abstract string Nombre&lt;br&gt;protected abstract int Precio_Base&lt;br&gt;public int Nivel&lt;br&gt;public int Precio&lt;br&gt;public void Subir_Nivel(Estadisticas stats)&lt;br&gt;public void Restaurar(int nivel, Estadisticas stats)&lt;br&gt;protected abstract void Aplicar_Efecto(Estadisticas stats)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="1975" y="1326" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora_Danio&lt;/b&gt;&lt;hr&gt;public override string Nombre&lt;br&gt;protected override int Precio_Base&lt;br&gt;protected override void Aplicar_Efecto(Estadisticas s)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora_Danio.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1595" y="1356" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora_Radio&lt;/b&gt;&lt;hr&gt;public override string Nombre&lt;br&gt;protected override int Precio_Base&lt;br&gt;protected override void Aplicar_Efecto(Estadisticas s)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora_Radio.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1595" y="1558" as="geometry" />
+        </mxCell>
+        <mxCell id="c72" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora_Suerte&lt;/b&gt;&lt;hr&gt;public override string Nombre&lt;br&gt;protected override int Precio_Base&lt;br&gt;protected override void Aplicar_Efecto(Estadisticas s)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora_Suerte.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1975" y="1638" as="geometry" />
+        </mxCell>
+        <mxCell id="c73" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora_Tiempo&lt;/b&gt;&lt;hr&gt;public override string Nombre&lt;br&gt;protected override int Precio_Base&lt;br&gt;protected override void Aplicar_Efecto(Estadisticas s)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora_Tiempo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1595" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="c74" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Mejora_Velocidad&lt;/b&gt;&lt;hr&gt;public override string Nombre&lt;br&gt;protected override int Precio_Base&lt;br&gt;protected override void Aplicar_Efecto(Estadisticas s)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Mejora_Velocidad.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1975" y="1840" as="geometry" />
+        </mxCell>
+        <mxCell id="c75" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Tienda&lt;/b&gt;&lt;hr&gt;readonly List&amp;lt;Mejora&amp;gt; mejoras&lt;br&gt;readonly Estadisticas stats&lt;br&gt;public IReadOnlyList&amp;lt;Mejora&amp;gt; Mejoras&lt;br&gt;public Tienda(Estadisticas stats)&lt;br&gt;public bool Puede_Comprar(int indice, int saldo)&lt;br&gt;public int Comprar(int indice, int saldo)&lt;br&gt;public static int Ronda_Del_Proximo_Impuesto(int ronda)&lt;br&gt;public static int Rondas_Restantes(int ronda)&lt;br&gt;public static int Monto_Proximo_Impuesto(int ronda)&lt;br&gt;public int[] Obtener_Niveles()&lt;br&gt;public void Restaurar_Niveles(int[] niveles)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Tienda/Tienda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="416" width="350" x="1595" y="1962" as="geometry" />
+        </mxCell>
+        <mxCell id="c76" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Banco_Preguntas_Hibrido&lt;/b&gt;&lt;hr&gt;const float TIMEOUT = 20f&lt;br&gt;readonly string urlProxy&lt;br&gt;readonly IProveedor_Preguntas local&lt;br&gt;readonly System.Random rnd = new System.Random()&lt;br&gt;UnityWebRequest req&lt;br&gt;float inicio&lt;br&gt;int dificultadPedida&lt;br&gt;Pregunta lista&lt;br&gt;public Banco_Preguntas_Hibrido(string urlProxy, IProveedor_Preguntas banco_local)&lt;br&gt;public void Precargar(int ronda)&lt;br&gt;public void Obtener(int dificultad, Action&amp;lt;Pregunta&amp;gt; alTerminar)&lt;br&gt;public void Actualizar()&lt;br&gt;void Cerrar()&lt;br&gt;Pregunta ConvertirGemini(string rawJson)&lt;br&gt;string LimpiarMarkdownJson(string texto)&lt;br&gt;Pregunta ConvertirPregunta(string json)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="504" width="350" x="1975" y="2042" as="geometry" />
+        </mxCell>
+        <mxCell id="c77" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_Candidate&lt;/b&gt;&lt;hr&gt;public Gemini_Content content&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1215" y="2114" as="geometry" />
+        </mxCell>
+        <mxCell id="c78" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_Content&lt;/b&gt;&lt;hr&gt;public Gemini_Part[] parts&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1215" y="2262" as="geometry" />
+        </mxCell>
+        <mxCell id="c79" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_GenConfig&lt;/b&gt;&lt;hr&gt;public string responseMimeType&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1595" y="2406" as="geometry" />
+        </mxCell>
+        <mxCell id="c80" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_Part&lt;/b&gt;&lt;hr&gt;public string text&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1215" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="c81" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_Request&lt;/b&gt;&lt;hr&gt;public Gemini_Content[] contents&lt;br&gt;public Gemini_GenConfig generationConfig&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1595" y="2554" as="geometry" />
+        </mxCell>
+        <mxCell id="c82" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Gemini_Response&lt;/b&gt;&lt;hr&gt;public Gemini_Candidate[] candidates&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1215" y="2558" as="geometry" />
+        </mxCell>
+        <mxCell id="c83" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Pedido_IA&lt;/b&gt;&lt;hr&gt;public int dificultad&lt;br&gt;public string idioma&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1975" y="2574" as="geometry" />
+        </mxCell>
+        <mxCell id="c84" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Respuesta_IA&lt;/b&gt;&lt;hr&gt;public string texto&lt;br&gt;public string[] opciones&lt;br&gt;public int correcta&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Hibrido.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="1215" y="2706" as="geometry" />
+        </mxCell>
+        <mxCell id="c85" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Banco_Preguntas_Local&lt;/b&gt;&lt;hr&gt;private Pregunta[] preguntas = Array.Empty&amp;lt;Pregunta&amp;gt;()&lt;br&gt;private readonly System.Random rnd = new System.Random()&lt;br&gt;private Idioma_Juego? idiomaCargado&lt;br&gt;public Banco_Preguntas_Local()&lt;br&gt;public void Obtener(int dificultad, Action&amp;lt;Pregunta&amp;gt; alTerminar)&lt;br&gt;private void Cargar_Segun_Idioma()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Banco_Preguntas_Local.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="1595" y="2712" as="geometry" />
+        </mxCell>
+        <mxCell id="c86" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Controlador_Trivia&lt;/b&gt;&lt;hr&gt;readonly IProveedor_Preguntas proveedor&lt;br&gt;int dificultad&lt;br&gt;public Estado_Trivia Estado = Estado_Trivia.Inactiva&lt;br&gt;public int Ganancias&lt;br&gt;public int GananciasFinales&lt;br&gt;public bool Participo&lt;br&gt;public bool Acerto&lt;br&gt;public Pregunta Pregunta_Actual&lt;br&gt;public int Ajuste ()&lt;br&gt;public Controlador_Trivia(IProveedor_Preguntas proveedor)&lt;br&gt;public void Iniciar(int ganancias, int ronda)&lt;br&gt;public void No_Participar()&lt;br&gt;public void Participar()&lt;br&gt;public void Responder(int indice)&lt;br&gt;public void Cerrar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Controlador_Trivia.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="482" width="350" x="1975" y="2732" as="geometry" />
+        </mxCell>
+        <mxCell id="c87" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Estado_Trivia&lt;/b&gt; &lt;i&gt;?enumeration?&lt;/i&gt;&lt;hr&gt;Inactiva&lt;br&gt;Decidiendo&lt;br&gt;Cargando&lt;br&gt;Respondiendo&lt;br&gt;Resultado&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Controlador_Trivia.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="1215" y="2886" as="geometry" />
+        </mxCell>
+        <mxCell id="c88" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;IProveedor_Preguntas&lt;/b&gt; &lt;i&gt;?interface?&lt;/i&gt;&lt;hr&gt;void Obtener(int dificultad, Action&amp;lt;Pregunta&amp;gt; alTerminar)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/IProveedor_Preguntas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="1595" y="3024" as="geometry" />
+        </mxCell>
+        <mxCell id="c89" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Lista_Preguntas&lt;/b&gt;&lt;hr&gt;public Pregunta[] preguntas&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Preguntas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="1215" y="3110" as="geometry" />
+        </mxCell>
+        <mxCell id="c90" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Pregunta&lt;/b&gt;&lt;hr&gt;public string texto&lt;br&gt;public string[] opciones&lt;br&gt;public int correcta&lt;br&gt;public int dificultad&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Trivia/Preguntas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="1595" y="3182" as="geometry" />
+        </mxCell>
+        <mxCell id="c91" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vinculo_Vistas_Presentador&lt;/b&gt;&lt;hr&gt;private Vista_Menu viewMenu&lt;br&gt;private Vista_Seleccionar_Idioma viewIdioma&lt;br&gt;private Ronda_Manager rondaManager&lt;br&gt;private Presentador_Menu presenter&lt;br&gt;public void Inicializar(Ronda_Manager manager)&lt;br&gt;private void CrearPresentador()&lt;br&gt;private void OnDestroy()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Iniciliazion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="262" width="350" x="3185" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c92" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected GameObject modeloVisual&lt;br&gt;public abstract void Dibujar(int posX, int posZ)&lt;br&gt;public virtual void Destruir()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="3565" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c93" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Alfil&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.28f&lt;br&gt;private Presentador_Enemigo_Alfil presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Alfil presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Alfil.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="3945" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c94" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Avaro&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.6f&lt;br&gt;private Presentador_Enemigo_Avaro presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Avaro presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Avaro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="4325" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c95" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Basico&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.7f&lt;br&gt;private Presentador_Enemigo_Basico presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Basico presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Basico.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="3565" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="c96" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Evasivo&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.45f&lt;br&gt;private Presentador_Enemigo_Evasivo presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Evasivo presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Evasivo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="3185" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c97" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Excavador&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.4f&lt;br&gt;private Presentador_Enemigo_Excavador presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Excavador presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Excavador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="3945" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="c98" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Fantasma&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.65f&lt;br&gt;private float tiempoVisible = 3f&lt;br&gt;private float tiempoInvisible = 2f&lt;br&gt;private Presentador_Enemigo_Fantasma presentador&lt;br&gt;private float tiempoAcumuladoMovimiento&lt;br&gt;private float tiempoAcumuladoVisibilidad&lt;br&gt;private bool estaInvisible&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Fantasma presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;private void Actualizar_Visibilidad()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Fantasma.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="460" width="350" x="4325" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="c99" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Mitosis&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.7f&lt;br&gt;private Presentador_Enemigo_Mitosis presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;private float escala = 1f&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Mitosis presentador)&lt;br&gt;public void Establecer_Escala(float escala)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Mitosis.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="3565" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="c100" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Regenerador&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 0.7f&lt;br&gt;private float intervaloRegeneracion = 5f&lt;br&gt;private Presentador_Enemigo_Regenerador presentador&lt;br&gt;private float tiempoMovimiento&lt;br&gt;private float tiempoRegeneracion&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Regenerador presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Regenerador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="3185" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="c101" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Salta&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 1.6f&lt;br&gt;private float alturaSalto = 0.8f&lt;br&gt;private float duracionSalto = 0.4f&lt;br&gt;private Presentador_Enemigo_Salta presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;private Vector3 origen&lt;br&gt;private Vector3 destino&lt;br&gt;private float progresoSalto = 1f&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Salta presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Salta.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="460" width="350" x="3945" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="c102" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Enemigo_Tanque&lt;/b&gt;&lt;hr&gt;private float intervaloMovimiento = 1.4f&lt;br&gt;private Presentador_Enemigo_Tanque presentador&lt;br&gt;private float tiempoAcumulado&lt;br&gt;public void Conectar_Presentador(Presentador_Enemigo_Tanque presentador)&lt;br&gt;public override void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Enemigo/Vista_Enemigo_Tanque.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="4325" y="966" as="geometry" />
+        </mxCell>
+        <mxCell id="c103" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Entidades&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;public abstract void Mover(int posX, int posZ)&lt;br&gt;public abstract void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Entidades.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="3565" y="1102" as="geometry" />
+        </mxCell>
+        <mxCell id="c104" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Explosion&lt;/b&gt;&lt;hr&gt;private GameObject referenciaVisual&lt;br&gt;private float duracionVisual = 0.25f&lt;br&gt;private void Awake()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Explosion/Vista_Explosion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="240" width="350" x="3185" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="c105" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Fin_Juego&lt;/b&gt;&lt;hr&gt;private GameObject panelFinJuego&lt;br&gt;private Button botonReiniciar&lt;br&gt;private TMP_Text labelTitulo&lt;br&gt;private TMP_Text labelDetalle&lt;br&gt;private TMP_Text labelReiniciar&lt;br&gt;public event Action OnReiniciarSolicitado&lt;br&gt;private bool _esVictoria&lt;br&gt;private void Awake()&lt;br&gt;private void OnEnable()&lt;br&gt;private void OnDisable()&lt;br&gt;private void OnDestroy()&lt;br&gt;public void Mostrar(bool esVictoria)&lt;br&gt;public void Ocultar()&lt;br&gt;public void RefrescarTextos()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Fin_Juego.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="3565" y="1282" as="geometry" />
+        </mxCell>
+        <mxCell id="c106" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Impuestos&lt;/b&gt;&lt;hr&gt;private GameObject panelImpuestos&lt;br&gt;private Button botonPagar&lt;br&gt;private TMP_Text labelTitulo&lt;br&gt;private TMP_Text labelMonto&lt;br&gt;private TMP_Text labelPagar&lt;br&gt;public event Action OnPagarSolicitado&lt;br&gt;private int _montoActual&lt;br&gt;private void Awake()&lt;br&gt;private void OnEnable()&lt;br&gt;private void OnDisable()&lt;br&gt;private void OnDestroy()&lt;br&gt;public void Mostrar(int monto)&lt;br&gt;public void Ocultar()&lt;br&gt;public void RefrescarTextos()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Impuesto.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="3945" y="1344" as="geometry" />
+        </mxCell>
+        <mxCell id="c107" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Menu&lt;/b&gt;&lt;hr&gt;private GameObject panelMenu&lt;br&gt;private Button botonJugar&lt;br&gt;private Button botonSeleccionarIdioma&lt;br&gt;private Button botonContinuar&lt;br&gt;private TMP_Text labelJugar&lt;br&gt;private TMP_Text labelSeleccionarIdioma&lt;br&gt;private TMP_Text labelContinuar&lt;br&gt;public event Action OnJugarSolicitado&lt;br&gt;public event Action OnSeleccionarIdiomaSolicitado&lt;br&gt;public event Action OnContinuarSolicitado&lt;br&gt;private void Awake()&lt;br&gt;private void OnDestroy()&lt;br&gt;public void Mostrar()&lt;br&gt;public void MostrarContinuar(bool visible)&lt;br&gt;public void Ocultar()&lt;br&gt;public void EstablecerTextos(string textoJugar, string textoSeleccionarIdioma, string continuar)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Menu.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="504" width="350" x="4325" y="1344" as="geometry" />
+        </mxCell>
+        <mxCell id="c108" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Moneda_Cobre&lt;/b&gt;&lt;hr&gt;private GameObject referenciaVisual&lt;br&gt;private void Awake()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Moneda/Vista_Moneda_Cobre.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="3185" y="1458" as="geometry" />
+        </mxCell>
+        <mxCell id="c109" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Moneda_Oro&lt;/b&gt;&lt;hr&gt;private GameObject referenciaVisual&lt;br&gt;private void Awake()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Moneda/Vista_Moneda_Oro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="3185" y="1704" as="geometry" />
+        </mxCell>
+        <mxCell id="c110" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Moneda_Plata&lt;/b&gt;&lt;hr&gt;private GameObject referenciaVisual&lt;br&gt;private void Awake()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Moneda/Vista_Moneda_Plata.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="3565" y="1704" as="geometry" />
+        </mxCell>
+        <mxCell id="c111" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Pozo&lt;/b&gt;&lt;hr&gt;private GameObject referenciaVisual&lt;br&gt;private Presentador_Pozo presentador&lt;br&gt;private float duracionVisual = 5f&lt;br&gt;private float tiempoTranscurrido&lt;br&gt;private bool activo&lt;br&gt;private bool yaNotificoVencimiento&lt;br&gt;public void Conectar_Presentador(Presentador_Pozo presentador)&lt;br&gt;public void Configurar_Duracion(float duracion)&lt;br&gt;private void Awake()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;private void Update()&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Otros/Vista_Pozo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="438" width="350" x="3945" y="1766" as="geometry" />
+        </mxCell>
+        <mxCell id="c112" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Personaje&lt;/b&gt;&lt;hr&gt;private GameObject modeloVisual&lt;br&gt;private Presentador_Personaje presentador&lt;br&gt;private Controlador_Teclas controladorTeclas&lt;br&gt;private void Awake()&lt;br&gt;public void Conectar_Presentador(Presentador_Personaje presentador)&lt;br&gt;private void Update()&lt;br&gt;public void Dibujar(int posX, int posZ)&lt;br&gt;public override void Mover(int posX, int posZ)&lt;br&gt;public override void Eliminar()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Personaje.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="328" width="350" x="4325" y="1876" as="geometry" />
+        </mxCell>
+        <mxCell id="c113" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Seleccionar_Idioma&lt;/b&gt;&lt;hr&gt;private GameObject panelIdioma&lt;br&gt;private Button botonEspanol&lt;br&gt;private Button botonIngles&lt;br&gt;private Button botonSalir&lt;br&gt;private TMP_Text labelEspanol&lt;br&gt;private TMP_Text labelIngles&lt;br&gt;private TMP_Text labelSalir&lt;br&gt;public event Action OnVolverSolicitado&lt;br&gt;private void Awake()&lt;br&gt;private void AlPulsarEspanol()&lt;br&gt;private void AlPulsarIngles()&lt;br&gt;private void AlPulsarSalir()&lt;br&gt;private void OnEnable()&lt;br&gt;private void OnDisable()&lt;br&gt;public void Mostrar()&lt;br&gt;public void Ocultar()&lt;br&gt;private void SeleccionarIdioma(Idioma_Juego idioma)&lt;br&gt;public void RefrescarTextos()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Seleccionar_Idioma.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="504" width="350" x="3185" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="c114" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Tablero&lt;/b&gt;&lt;hr&gt;private string rutaPrefabPar = &amp;quot;Baldosa_Par&amp;quot;&lt;br&gt;private string rutaPrefabImpar = &amp;quot;Baldosa_Impar&amp;quot;&lt;br&gt;private string rutaPrefabBorde = &amp;quot;Borde_Tablero&amp;quot;&lt;br&gt;private bool incluirBorde = true&lt;br&gt;private string rutaPrefabCalaveraCentral = &amp;quot;Calavera_Central&amp;quot;&lt;br&gt;private string rutaPrefabCalaveraCostado = &amp;quot;Calavera_Costado&amp;quot;&lt;br&gt;private string rutaPrefabEtiqueta = &amp;quot;Slot_Etiqueta&amp;quot;&lt;br&gt;private string rutaPrefabSeparador = &amp;quot;Separador&amp;quot;&lt;br&gt;private readonly List&amp;lt;GameObject&amp;gt; elementosInstanciados = new List&amp;lt;GameObject&amp;gt;()&lt;br&gt;public void Dibujar(Tablero tablero)&lt;br&gt;private void InstanciarBorde(GameObject prefab, int x, int z)&lt;br&gt;public void LimpiarTablero()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Tablero.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="526" width="350" x="3565" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="c115" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Datos_Mejora_Tienda&lt;/b&gt; &lt;i&gt;?struct?&lt;/i&gt;&lt;hr&gt;public string idMejora&lt;br&gt;public string claveNombre&lt;br&gt;public int nivel&lt;br&gt;public int precio&lt;br&gt;public bool puedeComprar&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Tienda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="3945" y="2232" as="geometry" />
+        </mxCell>
+        <mxCell id="c116" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Item_Tienda_UI&lt;/b&gt;&lt;hr&gt;public string idMejora; public TMP_Text labelNombre; public TMP_Text labelNivel; public TMP_Text labelPrecio; public TMP_Text labelBotonComprar; public Button botonComprar&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Tienda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="4325" y="2232" as="geometry" />
+        </mxCell>
+        <mxCell id="c117" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Tienda&lt;/b&gt;&lt;hr&gt;private GameObject panelTienda&lt;br&gt;private Button botonContinuar&lt;br&gt;private TMP_Text labelTitulo&lt;br&gt;private TMP_Text labelProximoImpuesto&lt;br&gt;private TMP_Text labelRondasRestantes&lt;br&gt;private TMP_Text labelContinuar&lt;br&gt;private Item_Tienda_UI[] itemsMejora&lt;br&gt;public event Action&amp;lt;string&amp;gt; OnComprarMejoraSolicitada&lt;br&gt;public event Action OnContinuarSolicitado&lt;br&gt;private Datos_Mejora_Tienda[] _mejorasActuales = Array.Empty&amp;lt;Datos_Mejora_Tienda&amp;gt;()&lt;br&gt;private int _proximoImpuesto&lt;br&gt;private int _rondasRestantes&lt;br&gt;private void Awake()&lt;br&gt;private void OnEnable()&lt;br&gt;private void OnDisable()&lt;br&gt;public void Mostrar(Datos_Mejora_Tienda[] mejoras, int proximoImpuesto, int rondasRestantes)&lt;br&gt;public void ActualizarDatos(Datos_Mejora_Tienda[] mejoras, int proximoImpuesto, int rondasRestantes)&lt;br&gt;public void Ocultar()&lt;br&gt;public void RefrescarTextos()&lt;br&gt;private Datos_Mejora_Tienda BuscarDatos(string idMejora)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Tienda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="680" width="350" x="4325" y="2434" as="geometry" />
+        </mxCell>
+        <mxCell id="c118" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Estado_Visual_Trivia&lt;/b&gt; &lt;i&gt;?enumeration?&lt;/i&gt;&lt;hr&gt;Decision&lt;br&gt;Cargando&lt;br&gt;Pregunta&lt;br&gt;Resultado&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Trivia.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="174" width="350" x="3945" y="2456" as="geometry" />
+        </mxCell>
+        <mxCell id="c119" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Trivia&lt;/b&gt;&lt;hr&gt;private GameObject panelTrivia&lt;br&gt;private GameObject panelDecision&lt;br&gt;private GameObject panelPregunta&lt;br&gt;private GameObject panelResultado&lt;br&gt;private Button botonParticipar&lt;br&gt;private Button botonNoParticipar&lt;br&gt;private Button botonContinuar&lt;br&gt;private Button[] botonesOpciones&lt;br&gt;private TMP_Text labelTitulo&lt;br&gt;private TMP_Text labelDetalle&lt;br&gt;private TMP_Text labelPregunta&lt;br&gt;private TMP_Text[] labelsOpciones&lt;br&gt;private TMP_Text labelParticipar&lt;br&gt;private TMP_Text labelNoParticipar&lt;br&gt;private TMP_Text labelContinuar&lt;br&gt;private TMP_Text labelResultado&lt;br&gt;private Presentador_Trivia _presentador&lt;br&gt;private Estado_Visual_Trivia _estadoActual = Estado_Visual_Trivia.Decision&lt;br&gt;private int _gananciaRonda&lt;br&gt;private int _gananciaAnterior&lt;br&gt;private int _gananciaNueva&lt;br&gt;private string _respuestaCorrecta = string.Empty&lt;br&gt;private bool _esResultadoSinRiesgo&lt;br&gt;private bool _esResultadoCorrecto&lt;br&gt;private void Awake()&lt;br&gt;private void OnEnable()&lt;br&gt;private void OnDisable()&lt;br&gt;public void Establecer_Presentador(Presentador_Trivia presentador)&lt;br&gt;public void MostrarDecision(int gananciaRonda)&lt;br&gt;public void MostrarCargando()&lt;br&gt;public void MostrarPregunta(Pregunta pregunta)&lt;br&gt;public void MostrarResultadoSinRiesgo(int gananciaRonda)&lt;br&gt;public void Mostrar_Resultado(bool acerto, string respuestaCorrecta, int gananciaAnterior, int gananciaNueva)&lt;br&gt;public void Ocultar()&lt;br&gt;private void ActivarSubpaneles(bool decision, bool pregunta, bool resultado)&lt;br&gt;private void ConfigurarBotonesAccion(bool decision, bool continuar)&lt;br&gt;private void RefrescarTextosFijos()&lt;br&gt;public void RefrescarTextos()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vista_Trivia.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1142" width="350" x="3185" y="2482" as="geometry" />
+        </mxCell>
+        <mxCell id="c120" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Controlador_Teclas&lt;/b&gt;&lt;hr&gt;private List&amp;lt;Tecla&amp;gt; teclas&lt;br&gt;private Presentador_Personaje presentador&lt;br&gt;public Controlador_Teclas(Presentador_Personaje p)&lt;br&gt;public void Verificar_Tecla_Presionada()&lt;br&gt;public void Inciiar(Presentador_Personaje p)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Controlador_Teclas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="218" width="350" x="3565" y="2504" as="geometry" />
+        </mxCell>
+        <mxCell id="c121" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Tecla&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;public KeyCode teclaAsignada&lt;br&gt;public KeyCode teclaAlternativa&lt;br&gt;public bool Verificar_Tecla_Ingresada()&lt;br&gt;public abstract void Ejecutar_Funcionalidad(Presentador_Personaje presentador)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Teclas/Tecla.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="3945" y="2658" as="geometry" />
+        </mxCell>
+        <mxCell id="c122" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Tecla_Abajo&lt;/b&gt;&lt;hr&gt;public Tecla_Abajo()&lt;br&gt;public override void Ejecutar_Funcionalidad(Presentador_Personaje presentador)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Teclas/Tecla_Abajo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="3565" y="2750" as="geometry" />
+        </mxCell>
+        <mxCell id="c123" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Tecla_Arriba&lt;/b&gt;&lt;hr&gt;public Tecla_Arriba()&lt;br&gt;public override void Ejecutar_Funcionalidad(Presentador_Personaje presentador)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Teclas/Tecla_Arriba.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="3945" y="2882" as="geometry" />
+        </mxCell>
+        <mxCell id="c124" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Tecla_Derecha&lt;/b&gt;&lt;hr&gt;public Tecla_Derecha()&lt;br&gt;public override void Ejecutar_Funcionalidad(Presentador_Personaje presentador)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Teclas/Tecla_Derecha.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="3565" y="2930" as="geometry" />
+        </mxCell>
+        <mxCell id="c125" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Tecla_Izquierda&lt;/b&gt;&lt;hr&gt;public Tecla_Izquierda()&lt;br&gt;public override void Ejecutar_Funcionalidad(Presentador_Personaje presentador)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Teclas/Tecla_Izquierda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152" width="350" x="3945" y="3062" as="geometry" />
+        </mxCell>
+        <mxCell id="c126" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#F8CECC;strokeColor=#B85450;" value="&lt;b&gt;Vista_Tiempo_Ronda&lt;/b&gt;&lt;hr&gt;private GameObject panelHud&lt;br&gt;private TMP_Text textoPlata&lt;br&gt;private TMP_Text textoRonda&lt;br&gt;private TMP_Text textoTiempo&lt;br&gt;public void Mostrar(bool visible)&lt;br&gt;public void ActualizarPlata(int monedas)&lt;br&gt;public void ActualizarRonda(int numeroRonda)&lt;br&gt;public void ActualizarTiempo(int segundosRestantes)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Vistas/Vistajuego/Vista_Tiempo_Ronda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="284" width="350" x="3565" y="3110" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected int Puntos_de_Vida&lt;br&gt;protected List&amp;lt;Moneda&amp;gt; Lista_Monedas&lt;br&gt;protected Celda celda_actual&lt;br&gt;protected Tablero tablero&lt;br&gt;protected Generador_Monedas generador_monedas&lt;br&gt;protected Controlador_Entidades controlador_entidades&lt;br&gt;protected Ronda ronda_manager&lt;br&gt;protected static Random rnd = new Random()&lt;br&gt;public virtual Celda Mover()&lt;br&gt;public virtual void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;public Celda Obtener_Celda_Actual()&lt;br&gt;public virtual List&amp;lt;Moneda&amp;gt; Obtener_Lista_Monedas()&lt;br&gt;public virtual void Reaccionar_A_Moneda(Moneda m)&lt;br&gt;public bool Esta_Vivo&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="504" width="350" x="800" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Fantasma&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Fantasma presentador&lt;br&gt;public Enemigo_Fantasma( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override void Decrementar_Vida(int Da�o_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Fantasma.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="306" width="350" x="800" y="1338" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Evasivo&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Evasivo presentador&lt;br&gt;private Personaje jugador&lt;br&gt;public Enemigo_Evasivo( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades, Personaje jugador)&lt;br&gt;public override Celda Mover()&lt;br&gt;public override void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Evasivo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="350" x="40" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Alfil&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Alfil presentador&lt;br&gt;public Enemigo_Alfil( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override void Decrementar_Vida(int Daño_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;public override Celda Mover()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Alfil.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="328" width="350" x="420" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Salta&lt;/b&gt;&lt;hr&gt;const int VIDA = 25&lt;br&gt;const int PROBABILIDAD_AZAR = 30&lt;br&gt;protected Presentador_Enemigo_Salta presentador&lt;br&gt;private readonly Personaje jugador&lt;br&gt;public Enemigo_Salta( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades, Personaje jugador)&lt;br&gt;public override Celda Mover()&lt;br&gt;private List&amp;lt;Celda&amp;gt; Obtener_Saltos_Validos()&lt;br&gt;private Celda Elegir_Destino(List&amp;lt;Celda&amp;gt; destinos)&lt;br&gt;public override void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Salta.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="460" width="350" x="420" y="1722" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Tanque&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Tanque presentador&lt;br&gt;public Enemigo_Tanque( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override void Decrementar_Vida(int Da�o_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Tanque.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="306" width="350" x="40" y="2052" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Mitosis&lt;/b&gt;&lt;hr&gt;public static Action&amp;lt;Enemigo&amp;gt; Registrador&lt;br&gt;const int GENERACION_MAXIMA = 2&lt;br&gt;static readonly int[] VIDA =&lt;br&gt;static readonly int[] MONEDAS =&lt;br&gt;static readonly float[] ESCALA =&lt;br&gt;protected Presentador_Enemigo_Mitosis presentador&lt;br&gt;private readonly int generacion&lt;br&gt;private bool dividido&lt;br&gt;public int Generacion&lt;br&gt;public float Escala&lt;br&gt;public Enemigo_Mitosis( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades) : this(celdaInicial, tablero, generadorMonedas, controladorEntidades, 0)&lt;br&gt;private Enemigo_Mitosis( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades, int generacion)&lt;br&gt;public override void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;private void Dividirse()&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Mitosis.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="636" width="350" x="40" y="1388" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Regenerador&lt;/b&gt;&lt;hr&gt;const int VIDA_INICIAL = 30&lt;br&gt;const int CURACION = 1&lt;br&gt;protected Presentador_Enemigo_Regenerador presentador&lt;br&gt;private readonly int vidaMaxima&lt;br&gt;public Enemigo_Regenerador( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public void Regenerar()&lt;br&gt;public override void Decrementar_Vida(int Danio_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Regenerador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="800" y="1672" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Excavador&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Excavador presentador&lt;br&gt;private int dirX = 0&lt;br&gt;private int dirZ = 0&lt;br&gt;public Enemigo_Excavador( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override void Decrementar_Vida(int Daño_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;public override Celda Mover()&lt;br&gt;private bool EsCeldaBloqueada(Celda c)&lt;br&gt;private void AplicarMovimiento(Celda destino)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Excavador.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="438" width="350" x="420" y="1256" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Enemigo_Basico&lt;/b&gt;&lt;hr&gt;protected Presentador_Enemigo_Basico presentador&lt;br&gt;public Enemigo_Basico( Celda celdaInicial, Tablero tablero, Generador_Monedas generadorMonedas, Controlador_Entidades controladorEntidades)&lt;br&gt;public override void Decrementar_Vida(int Daño_Recibido)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Enemigo/Enemigo_Basico.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="306" width="350" x="800" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Moneda_Oro&lt;/b&gt;&lt;hr&gt;private bool atrapada&lt;br&gt;public Moneda_Oro()&lt;br&gt;public override void Dibujar( int Pos_X, int Pos_Z)&lt;br&gt;public override void Atrapada()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Moneda/Moneda_Oro.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="420" y="2456" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Moneda&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected int valor_moneda&lt;br&gt;public void Ubicar_En_Celda(Celda nuevaCelda)&lt;br&gt;public int Obtener_Valor()&lt;br&gt;public abstract void Atrapada()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Moneda/Monedas.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="800" y="2674" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Moneda_Cobre&lt;/b&gt;&lt;hr&gt;private bool atrapada&lt;br&gt;public Moneda_Cobre()&lt;br&gt;public override void Dibujar( int Pos_X, int Pos_Z)&lt;br&gt;public override void Atrapada()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Moneda/Moneda_Cobre.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="40" y="2386" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Moneda_Plata&lt;/b&gt;&lt;hr&gt;private bool atrapada&lt;br&gt;public Moneda_Plata()&lt;br&gt;public override void Dibujar( int Pos_X, int Pos_Z)&lt;br&gt;public override void Atrapada()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Moneda/Moneda_Plata.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="40" y="2610" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Personaje&lt;/b&gt;&lt;hr&gt;public Celda Celda_Actual&lt;br&gt;private Controlador_Movimiento controladorMovimiento&lt;br&gt;private Tablero Tablero&lt;br&gt;private Presentador_Personaje presentador&lt;br&gt;public Personaje(Celda celda, Tablero tablero, Controlador_Entidades controladorEntidades)&lt;br&gt;public Presentador_Personaje obtener_presentador()&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;public void Actualizar_Posicion(Celda Celda_A_La_Que_Se_Mueve)&lt;br&gt;public Celda Obtener_Celda_Actual()&lt;br&gt;public Controlador_Movimiento Obtener_Controlador_Movimiento()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Personaje.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="460" width="350" x="40" y="2834" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Celda&lt;/b&gt;&lt;hr&gt;private List&amp;lt;Entidad&amp;gt; Entidades&lt;br&gt;private int x&lt;br&gt;private int z&lt;br&gt;public Celda(int x, int z)&lt;br&gt;public bool Esta_Libre()&lt;br&gt;public bool TieneExplosion()&lt;br&gt;public bool Hay_Enemigo()&lt;br&gt;public bool Hay_Pozo()&lt;br&gt;public void Establecer_Entidad(Entidad entidad)&lt;br&gt;public List&amp;lt;Entidad&amp;gt; Obtener_Entidades()&lt;br&gt;public bool Quitar_Entidad(Entidad entidad)&lt;br&gt;public int Obtener_Posicion_X()&lt;br&gt;public int Obtener_Posicion_Z()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Tablero/Celda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="394" width="350" x="40" y="3322" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Pozo&lt;/b&gt;&lt;hr&gt;private static readonly Queue&amp;lt;Pozo&amp;gt; pozosActivos = new Queue&amp;lt;Pozo&amp;gt;()&lt;br&gt;private float Duracion_Pozo&lt;br&gt;private Celda celdaOcupada&lt;br&gt;private bool estaEliminado&lt;br&gt;public Pozo()&lt;br&gt;public static void Establecer_Pozo(Celda celda)&lt;br&gt;public static void Eliminar_Pozo_Mas_Antiguo()&lt;br&gt;private void Eliminar_Instancia()&lt;br&gt;public float Obtener_Duracion()&lt;br&gt;public bool Verificar_Tipo_Entidad(Celda c)&lt;br&gt;public override void Dibujar(int Pos_X, int Pos_Z)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Entidades/Otros/Pozo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="416" width="350" x="420" y="2680" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Controlador_Colisiones&lt;/b&gt;&lt;hr&gt;private Dictionary&amp;lt;(Type, Type), IManejador_Colision&amp;gt; manejadores&lt;br&gt;public Controlador_Colisiones()&lt;br&gt;public void Registrar_Colision&amp;lt;TA, TB&amp;gt;(Action&amp;lt;TA, TB&amp;gt; accion) where TA : Entidad where TB : Entidad&lt;br&gt;public void Manejar_Colision(Entidad a, Entidad b)&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Modelo/Colisiones/Controlador_Colisiones.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="262" width="350" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Enemigo&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;protected Enemigo enemigo&lt;br&gt;protected Vista_Enemigo vista_enemigo&lt;br&gt;protected Presentador_Enemigo(Enemigo enemigo)&lt;br&gt;public abstract void Mover()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Enemigo/Presentador_Enemigo.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2390" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Moneda&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;&lt;i&gt;(sin miembros declarados)&lt;/i&gt;&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_Monedas/Presentador_Moneda.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="350" x="2770" y="1576" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#E1D5E7;strokeColor=#9673A6;" value="&lt;b&gt;Presentador_Explosion&lt;/b&gt;&lt;hr&gt;private readonly Vista_Explosion vista&lt;br&gt;public Presentador_Explosion()&lt;br&gt;public override void dibujar(int posX, int posZ)&lt;br&gt;public override void EliminarEntidad()&lt;br&gt;&lt;font color=&quot;#777777&quot; style=&quot;font-size:10px&quot;&gt;Scripts_Proyecto_Final/Presentador/P_ Explosion/Presentador_Explosion.cs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="196" width="350" x="2390" y="1374" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e1" edge="1" parent="1" source="c17" style="endArrow=block;endFill=0;endSize=16;dashed=1;html=1;" target="c16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e2" edge="1" parent="1" source="c38" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e3" edge="1" parent="1" source="c20" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e4" edge="1" parent="1" source="c21" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e5" edge="1" parent="1" source="c22" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e6" edge="1" parent="1" source="c23" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e7" edge="1" parent="1" source="c24" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e8" edge="1" parent="1" source="c25" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e9" edge="1" parent="1" source="c27" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e10" edge="1" parent="1" source="c29" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e11" edge="1" parent="1" source="c33" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e12" edge="1" parent="1" source="c35" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e13" edge="1" parent="1" source="c66" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e14" edge="1" parent="1" source="c45" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e15" edge="1" parent="1" source="c46" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e16" edge="1" parent="1" source="c47" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e17" edge="1" parent="1" source="c48" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e18" edge="1" parent="1" source="c49" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e19" edge="1" parent="1" source="c50" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e20" edge="1" parent="1" source="c51" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e21" edge="1" parent="1" source="c52" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e22" edge="1" parent="1" source="c53" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e23" edge="1" parent="1" source="c54" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e24" edge="1" parent="1" source="c57" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e25" edge="1" parent="1" source="c58" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e26" edge="1" parent="1" source="c59" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e27" edge="1" parent="1" source="c70" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e28" edge="1" parent="1" source="c71" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e29" edge="1" parent="1" source="c72" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e30" edge="1" parent="1" source="c73" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e31" edge="1" parent="1" source="c74" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e32" edge="1" parent="1" source="c76" style="endArrow=block;endFill=0;endSize=16;dashed=1;html=1;" target="c88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e33" edge="1" parent="1" source="c85" style="endArrow=block;endFill=0;endSize=16;dashed=1;html=1;" target="c88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e34" edge="1" parent="1" source="c112" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e35" edge="1" parent="1" source="c93" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e36" edge="1" parent="1" source="c94" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e37" edge="1" parent="1" source="c95" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e38" edge="1" parent="1" source="c96" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e39" edge="1" parent="1" source="c97" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e40" edge="1" parent="1" source="c98" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e41" edge="1" parent="1" source="c99" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e42" edge="1" parent="1" source="c100" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e43" edge="1" parent="1" source="c101" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e44" edge="1" parent="1" source="c102" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e45" edge="1" parent="1" source="c122" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c121" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e46" edge="1" parent="1" source="c123" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c121" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e47" edge="1" parent="1" source="c124" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c121" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e48" edge="1" parent="1" source="c125" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c121" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e50" edge="1" parent="1" source="c28" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c25" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-2105" y="1765.25" as="sourcePoint" />
+            <mxPoint x="-7590" y="590.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3e51" edge="1" parent="1" source="c34" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e52" edge="1" parent="1" source="c44" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e53" edge="1" parent="1" source="c56" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e54" edge="1" parent="1" source="c31" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e55" edge="1" parent="1" source="c60" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e56" edge="1" parent="1" source="c104" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e57" edge="1" parent="1" source="c108" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e58" edge="1" parent="1" source="c110" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e59" edge="1" parent="1" source="c111" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e60" edge="1" parent="1" source="c28" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e61" edge="1" parent="1" source="c26" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e62" edge="1" parent="1" source="c36" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e63" edge="1" parent="1" source="c37" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e64" edge="1" parent="1" source="c55" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e65" edge="1" parent="1" source="c92" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e66" edge="1" parent="1" source="c109" style="endArrow=block;endFill=0;endSize=16;html=1;" target="c103" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e67" edge="1" parent="1" source="c43" style="startArrow=diamondThin;startFill=1;endArrow=none;html=1;strokeColor=#555555;" target="c42" value="1 : *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e68" edge="1" parent="1" source="c42" style="startArrow=diamondThin;startFill=0;endArrow=none;html=1;strokeColor=#666666;" target="c30" value="1 : *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e69" edge="1" parent="1" source="c39" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c43" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e70" edge="1" parent="1" source="c39" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c38" value="moves">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e71" edge="1" parent="1" source="c39" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c18" value="checks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e72" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c38" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e73" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c43" value="area">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e74" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c18" value="checks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e75" edge="1" parent="1" source="c18" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c14" value="dispatches">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e76" edge="1" parent="1" source="c19" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c43" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e77" edge="1" parent="1" source="c19" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c32" value="drops">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e78" edge="1" parent="1" source="c32" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c43" value="places">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e79" edge="1" parent="1" source="c41" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c19" value="tracks *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e80" edge="1" parent="1" source="c9" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c11" value="creates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e81" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c9" value="loads">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e82" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c7" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e83" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c75" value="controls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e84" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c86" value="controls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e85" edge="1" parent="1" source="c75" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c7" value="updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e86" edge="1" parent="1" source="c75" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c69" value="offers *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e87" edge="1" parent="1" source="c86" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c88" value="requests">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e88" edge="1" parent="1" source="c76" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c85" value="fallback">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e89" edge="1" parent="1" source="c1" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c13" value="starts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3e90" edge="1" parent="1" source="c1" style="endArrow=open;html=1;strokeColor=#777777;dashed=1;fontSize=10;" target="c86" value="starts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

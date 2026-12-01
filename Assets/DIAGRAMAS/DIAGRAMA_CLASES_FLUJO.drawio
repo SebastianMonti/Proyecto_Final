@@ -1,0 +1,229 @@
+<mxfile host="app.diagrams.net" agent="Copilot">
+  <diagram id="diagrama-v4-juego" name="C?mo funciona el juego">
+    <mxGraphModel dx="3295" dy="1555" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="3000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="flujo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=15;align=left;spacing=10;" value="CICLO DE JUEGO: Menu inicia partida -&amp;gt; Batalla y recoleccion -&amp;gt; Trivia (premia o reduce ganancias) -&amp;gt; Tienda -&amp;gt; cada 5 rondas: Impuesto -&amp;gt; siguiente ronda. Si no alcanza el dinero: Fin del juego." vertex="1">
+          <mxGeometry height="80" width="3270" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_inicio" parent="1" style="swimlane;startSize=40;rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;verticalAlign=top;connectable=0;fontSize=16;" value="1. INICIO Y RONDAS" vertex="1">
+          <mxGeometry height="1360" width="915" x="30" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_combate" parent="1" style="swimlane;startSize=40;rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;verticalAlign=top;connectable=0;fontSize=16;" value="2. BATALLA EN EL TABLERO" vertex="1">
+          <mxGeometry height="1780" width="1225" x="1020" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="panel_progreso" parent="1" style="swimlane;startSize=40;rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontStyle=1;verticalAlign=top;connectable=0;fontSize=16;" value="3. RECOMPENSAS Y PROGRESION" vertex="1">
+          <mxGeometry height="1360" width="915" x="2310" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Prueba&lt;/b&gt;&lt;hr&gt;- Ronda_Manager manager&lt;br&gt;- Controlador_Explosiones controladorExplosiones&lt;br&gt;- Banco_Preguntas_Hibrido banco&lt;br&gt;+ Start()&lt;br&gt;+ Update()&lt;br&gt;+ OnDestroy()" vertex="1">
+          <mxGeometry height="224" width="290" x="40" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Ronda_Manager&lt;/b&gt;&lt;hr&gt;- Cargador_Rondas cargador&lt;br&gt;- Estadisticas stats&lt;br&gt;- Controlador_Trivia trivia&lt;br&gt;+ Tienda tienda&lt;br&gt;- Ronda ronda&lt;br&gt;+ int Numero&lt;br&gt;+ Fase Fase&lt;br&gt;+ bool EsVictoria&lt;br&gt;+ Iniciar_Partida()&lt;br&gt;+ Iniciar_Ronda()&lt;br&gt;+ Actualizar(float)&lt;br&gt;+ Terminar_Trivia()&lt;br&gt;+ Terminar_Tienda()&lt;br&gt;+ Intentar_Pagar_Impuesto(): bool&lt;br&gt;+ Avanzar_Ronda()" vertex="1">
+          <mxGeometry height="384" width="290" x="350" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Fase&lt;/b&gt; &lt;i&gt;?enum?&lt;/i&gt;&lt;hr&gt;Batalla&lt;br&gt;Trivia&lt;br&gt;Tienda&lt;br&gt;Impuestos&lt;br&gt;FinJuego" vertex="1">
+          <mxGeometry height="184" width="290" x="660" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Cargador_Rondas&lt;/b&gt;&lt;hr&gt;- Fabrica_Enemigos fabrica&lt;br&gt;- Tablero tablero&lt;br&gt;+ ObtenerDatosRonda(int): DatosRonda&lt;br&gt;+ EsUltimaRonda(int): bool" vertex="1">
+          <mxGeometry height="184" width="290" x="660" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Fabrica_Enemigos&lt;/b&gt;&lt;hr&gt;- List&amp;lt;Func&amp;lt;Celda, Enemigo&amp;gt;&amp;gt; creadores&lt;br&gt;+ CantidadTipos: int&lt;br&gt;+ Crear(int, Celda): Enemigo" vertex="1">
+          <mxGeometry height="164" width="290" x="40" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;DatosRonda&lt;/b&gt;&lt;hr&gt;+ int Numero&lt;br&gt;+ int CantidadHorda&lt;br&gt;+ int Impuesto&lt;br&gt;+ List&amp;lt;Enemigo&amp;gt; horda" vertex="1">
+          <mxGeometry height="164" width="290" x="350" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="&lt;b&gt;Ronda&lt;/b&gt;&lt;hr&gt;+ DatosRonda Datos&lt;br&gt;+ float TiempoRestante&lt;br&gt;- List&amp;lt;Enemigo&amp;gt; enemigos&lt;br&gt;+ bool Terminada&lt;br&gt;+ bool SinEnemigos&lt;br&gt;+ Actualizar_Tiempo(float)&lt;br&gt;+ Agregar_Horda(List&amp;lt;Enemigo&amp;gt;)&lt;br&gt;+ Limpiar_Enemigos()" vertex="1">
+          <mxGeometry height="244" width="290" x="660" y="563" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Tablero&lt;/b&gt;&lt;hr&gt;- Celda[,] tablero&lt;br&gt;- int ancho_x, ancho_z&lt;br&gt;+ Obtener_Celda(int, int): Celda&lt;br&gt;+ Obtener_Celdas_En_Cruz(Celda, int)&lt;br&gt;+ Obtener_Celdas_Libres()" vertex="1">
+          <mxGeometry height="204" width="290" x="1030" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Celda&lt;/b&gt;&lt;hr&gt;- List&amp;lt;Entidad&amp;gt; Entidades&lt;br&gt;- int x, z&lt;br&gt;+ Establecer_Entidad(Entidad)&lt;br&gt;+ Quitar_Entidad(Entidad): bool&lt;br&gt;+ Hay_Enemigo(): bool&lt;br&gt;+ Obtener_Entidades(): List&amp;lt;Entidad&amp;gt;" vertex="1">
+          <mxGeometry height="224" width="290" x="1340" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Entidad&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;# Celda celda&lt;br&gt;+ Dibujar(int, int)*" vertex="1">
+          <mxGeometry height="124" width="290" x="1650" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Personaje&lt;/b&gt;&lt;hr&gt;+ Celda Celda_Actual&lt;br&gt;- Controlador_Movimiento controladorMovimiento&lt;br&gt;+ Actualizar_Posicion(Celda)&lt;br&gt;+ Obtener_Celda_Actual(): Celda" vertex="1">
+          <mxGeometry height="184" width="290" x="1960" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Controlador_Movimiento&lt;/b&gt;&lt;hr&gt;- Tablero tablero&lt;br&gt;- Personaje personaje&lt;br&gt;- Controlador_Entidades controladorEntidades&lt;br&gt;+ Mover(Direccion): bool" vertex="1">
+          <mxGeometry height="184" width="290" x="1650" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Controlador_Entidades&lt;/b&gt;&lt;hr&gt;- Controlador_Colisiones controlador_colisiones&lt;br&gt;- Estadisticas estadisticas&lt;br&gt;+ Chequear_Colision(Entidad, Celda)" vertex="1">
+          <mxGeometry height="184" width="290" x="1960" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Controlador_Colisiones&lt;/b&gt;&lt;hr&gt;- Dictionary&amp;lt;Type, IManejador_Colision&amp;gt; manejadores&lt;br&gt;+ Registrar_Colision&amp;lt;TA, TB&amp;gt;(Action&amp;lt;TA, TB&amp;gt;)&lt;br&gt;+ Manejar_Colision(Entidad, Entidad)" vertex="1">
+          <mxGeometry height="204" width="290" x="1030" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Controlador_Explosiones&lt;/b&gt;&lt;hr&gt;- Estadisticas estadisticas&lt;br&gt;- Personaje personaje&lt;br&gt;- Tablero tablero&lt;br&gt;+ bool Pausado&lt;br&gt;+ Actualizar(float)&lt;br&gt;+ Explotar()" vertex="1">
+          <mxGeometry height="204" width="290" x="1340" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Explosion&lt;/b&gt;&lt;hr&gt;- int da?o&lt;br&gt;+ Obtener_Da?o(): int&lt;br&gt;+ Dibujar(int, int)" vertex="1">
+          <mxGeometry height="144" width="290" x="1650" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Enemigo&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;# int Puntos_de_Vida&lt;br&gt;# Celda celda_actual&lt;br&gt;# List&amp;lt;Moneda&amp;gt; Lista_Monedas&lt;br&gt;+ Mover(): Celda&lt;br&gt;+ Decrementar_Vida(int)&lt;br&gt;+ Esta_Vivo: bool" vertex="1">
+          <mxGeometry height="204" width="290" x="1960" y="563" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Enemigo_Basico&lt;/b&gt;&lt;hr&gt;+ Decrementar_Vida(int)&lt;br&gt;+ Dibujar(int, int)" vertex="1">
+          <mxGeometry height="124" width="290" x="1030" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Enemigo_Avaro&lt;/b&gt;&lt;hr&gt;+ Mover(): Celda&lt;br&gt;+ Reaccionar_A_Moneda(Moneda)" vertex="1">
+          <mxGeometry height="124" width="290" x="1340" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Moneda&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;# int valor_moneda&lt;br&gt;+ Obtener_Valor(): int&lt;br&gt;+ Atrapada()*" vertex="1">
+          <mxGeometry height="144" width="290" x="1650" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Moneda_Cobre&lt;/b&gt;&lt;hr&gt;- bool atrapada&lt;br&gt;+ Atrapada()&lt;br&gt;+ Dibujar(int, int)" vertex="1">
+          <mxGeometry height="144" width="290" x="1030" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#D5E8D4;strokeColor=#82B366;" value="&lt;b&gt;Generador_Monedas&lt;/b&gt;&lt;hr&gt;- Tablero tablero&lt;br&gt;- Estadisticas estadisticas&lt;br&gt;- List&amp;lt;Moneda&amp;gt; monedasActivas&lt;br&gt;+ Generar_Monedas(Celda, Enemigo)&lt;br&gt;+ Limpiar_Monedas_Activas()" vertex="1">
+          <mxGeometry height="184" width="290" x="1340" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Estadisticas&lt;/b&gt;&lt;hr&gt;+ int monedas_actuales&lt;br&gt;+ int radio, da?o&lt;br&gt;+ float velocidad, Suerte&lt;br&gt;+ Sumar_Monedas(int)&lt;br&gt;+ Pagar_Impuesto(int): bool&lt;br&gt;+ Obtener_Monedas(): int&lt;br&gt;+ Obtener_Radio(): int&lt;br&gt;+ Obtener_Da?o(): int" vertex="1">
+          <mxGeometry height="244" width="290" x="2320" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Estado_Trivia&lt;/b&gt; &lt;i&gt;?enum?&lt;/i&gt;&lt;hr&gt;Inactiva&lt;br&gt;Decidiendo&lt;br&gt;Cargando&lt;br&gt;Respondiendo&lt;br&gt;Resultado" vertex="1">
+          <mxGeometry height="184" width="290" x="2630" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Controlador_Trivia&lt;/b&gt;&lt;hr&gt;- IProveedor_Preguntas proveedor&lt;br&gt;+ Estado_Trivia Estado&lt;br&gt;+ int Ganancias&lt;br&gt;+ int GananciasFinales&lt;br&gt;+ Iniciar(int, int)&lt;br&gt;+ Participar()&lt;br&gt;+ No_Participar()&lt;br&gt;+ Responder(int)&lt;br&gt;+ Ajuste(): int" vertex="1">
+          <mxGeometry height="264" width="290" x="2940" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;IProveedor_Preguntas&lt;/b&gt; &lt;i&gt;?interface?&lt;/i&gt;&lt;hr&gt;+ Obtener(int, Action&amp;lt;Pregunta&amp;gt;)" vertex="1">
+          <mxGeometry height="110" width="290" x="2630" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Banco_Preguntas_Hibrido&lt;/b&gt;&lt;hr&gt;- string urlProxy&lt;br&gt;- IProveedor_Preguntas local&lt;br&gt;+ Precargar(int)&lt;br&gt;+ Obtener(int, Action&amp;lt;Pregunta&amp;gt;)&lt;br&gt;+ Actualizar()" vertex="1">
+          <mxGeometry height="184" width="290" x="2320" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Tienda&lt;/b&gt;&lt;hr&gt;- List&amp;lt;Mejora&amp;gt; mejoras&lt;br&gt;- Estadisticas stats&lt;br&gt;+ Puede_Comprar(int, int): bool&lt;br&gt;+ Comprar(int, int): int&lt;br&gt;+ Obtener_Niveles(): int[]" vertex="1">
+          <mxGeometry height="184" width="290" x="2940" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Mejora&lt;/b&gt; &lt;i&gt;?abstract?&lt;/i&gt;&lt;hr&gt;+ int Nivel&lt;br&gt;+ int Precio&lt;br&gt;+ Subir_Nivel(Estadisticas)&lt;br&gt;+ Restaurar(int, Estadisticas)&lt;br&gt;# Aplicar_Efecto(Estadisticas)*" vertex="1">
+          <mxGeometry height="184" width="290" x="2630" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=28;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Mejora_Radio&lt;/b&gt;&lt;hr&gt;+ Nombre: string&lt;br&gt;# Aplicar_Efecto(Estadisticas)" vertex="1">
+          <mxGeometry height="124" width="290" x="2320" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="c11" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c10" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="c17" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c10" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="c18" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c17" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="c19" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c17" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="c20" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c10" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="c21" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c20" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="c16" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c10" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="c30" style="endArrow=block;endFill=0;endSize=16;html=1;strokeColor=#2F5597;" target="c29" value="inherits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="c27" style="endArrow=block;endFill=0;endSize=16;dashed=1;html=1;strokeColor=#7030A0;" target="c26" value="implements">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="c1" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c2" value="creates / updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="c1" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c15" value="updates in battle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c4" value="loads round">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="c4" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c5" value="creates horde">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="c4" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c6" value="builds data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="c5" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c17" value="creates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c7" value="controls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="c7" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c17" value="tracks *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c3" value="changes phase">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="c8" style="startArrow=diamondThin;startFill=1;endArrow=none;html=1;strokeColor=#555555;" target="c9" value="1 : *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="c9" style="startArrow=diamondThin;startFill=1;endArrow=none;html=1;strokeColor=#555555;" target="c10" value="contains *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="c12" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c11" value="moves">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="c12" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c8" value="checks bounds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="c12" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c13" value="checks collision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c11" value="uses position">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c8" value="gets blast cells">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="c15" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c13" value="resolves hits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c14" value="dispatches">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="c13" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c23" value="adds coin value">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="c17" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c22" value="drops rewards">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="c22" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c8" value="places coins">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="c22" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c23" value="uses luck">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c25" value="starts after battle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="c25" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c26" value="requests question">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c23" value="updates balance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="c2" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c28" value="opens shop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="c28" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c29" value="offers upgrades">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="c28" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c23" value="applies purchase">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" edge="1" parent="1" source="c29" style="endArrow=open;html=1;strokeColor=#666666;dashed=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="c23" value="changes stats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;size=15;fontSize=12;" value="Transiciones de Ronda_Manager a Batalla (se agota el tiempo) -&amp;gt; Trivia -&amp;gt; Tienda -&amp;gt; Impuestos cada 5 rondas -&amp;gt; nueva Batalla. Si no puede pagar el impuesto: FinJuego. Al completar la ronda final: victoria." vertex="1">
+          <mxGeometry height="105" width="970" x="30" y="1525" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
